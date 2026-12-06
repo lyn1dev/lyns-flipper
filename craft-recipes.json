@@ -6814,6 +6814,25 @@
     },
     "requirement": null
   },
+  "DAYSWITCH": {
+    "item_id": "DAYSWITCH",
+    "name": "Dayswitch",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_SAND": 16,
+      "ENCHANTED_SUNFLOWER": 16,
+      "LEVER": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "DOUBLE_PLANT",
+      "collection_name": "Sunflower",
+      "tier": 3,
+      "tier_code": "DOUBLE_PLANT_3",
+      "amount_required": 10000
+    }
+  },
   "DAY_CRYSTAL": {
     "item_id": "DAY_CRYSTAL",
     "name": "Day Crystal",
@@ -20057,6 +20076,24 @@
       "tier": 5,
       "tier_code": "ICE_5",
       "amount_required": 1000
+    }
+  },
+  "MAGIC_FOR_PETS": {
+    "item_id": "MAGIC_FOR_PETS",
+    "name": "Magic For Pets In A Hurry",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_PAPER": 3,
+      "ENCHANTED_RABBIT_HIDE": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "SUGAR_CANE",
+      "collection_name": "Sugar Cane",
+      "tier": 7,
+      "tier_code": "SUGAR_CANE_7",
+      "amount_required": 10000
     }
   },
   "MAGIC_MUSHROOM_SOUP": {
