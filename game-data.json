@@ -9,6 +9,16 @@
         "ESSENCE_SAFARI": 2500
       }
     },
+    "ENCHANTMENT_GROWTH_7": {
+      "name": "Growth VII",
+      "category": "safari",
+      "shop": "Archie",
+      "count": 1,
+      "materials": {
+        "ESSENCE_SAFARI": 10000,
+        "HELIXIS": 16
+      }
+    },
     "ENCHANTMENT_EXPERIENCE_5": {
       "name": "Experience V",
       "category": "ice",

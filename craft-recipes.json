@@ -9192,10 +9192,10 @@
   "ENCHANTED_ICE": {
     "item_id": "ENCHANTED_ICE",
     "name": "Enchanted Ice",
-    "count": 1,
+    "count": 9,
     "tier": "UNCOMMON",
     "materials": {
-      "ICE": 160
+      "PACKED_ICE": 160
     },
     "requirement": {
       "type": "collection",
