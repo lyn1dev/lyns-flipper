@@ -27,9 +27,9 @@
     },
     "requirement": {
       "type": "slayer",
-      "slayer_type": "wolf",
+      "slayer_type": "zombie",
       "level": 3,
-      "name": "Wolf Slayer 3"
+      "name": "Zombie Slayer 3"
     }
   },
   "ABSOLUTE_ENDER_PEARL": {
@@ -748,6 +748,24 @@
       "name": "Blaze Slayer 7"
     }
   },
+  "ANOMALY_DETECTOR": {
+    "item_id": "ANOMALY_DETECTOR",
+    "name": "Anomaly Detector",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_IRON": 64,
+      "ENCHANTED_COPPER_INGOT": 8
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "IRON_INGOT",
+      "collection_name": "Iron Ingot",
+      "tier": 6,
+      "tier_code": "IRON_INGOT_6",
+      "amount_required": 5000
+    }
+  },
   "ANTI_BITE_SCARF": {
     "item_id": "ANTI_BITE_SCARF",
     "name": "Anti-Bite Scarf",
@@ -1059,6 +1077,23 @@
       "name": "Enderman Slayer 6"
     }
   },
+  "AUTOSTEP_TALISMAN": {
+    "item_id": "AUTOSTEP_TALISMAN",
+    "name": "Autostep Talisman",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "ENCHANTED_COPPER_INGOT": 4
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "COPPER_INGOT",
+      "collection_name": "Copper Ingot",
+      "tier": 4,
+      "tier_code": "COPPER_INGOT_4",
+      "amount_required": 1000
+    }
+  },
   "AUTO_SMELTER": {
     "item_id": "AUTO_SMELTER",
     "name": "Auto Smelter",
@@ -1072,9 +1107,9 @@
       "type": "collection",
       "collection_id": "COBBLESTONE",
       "collection_name": "Cobblestone",
-      "tier": 3,
-      "tier_code": "COBBLESTONE_3",
-      "amount_required": 250
+      "tier": 2,
+      "tier_code": "COBBLESTONE_2",
+      "amount_required": 100
     }
   },
   "AXE_OF_THE_SHREDDED": {
@@ -1112,21 +1147,57 @@
       "amount_required": 500000
     }
   },
+  "BAIT_ARTIFACT": {
+    "item_id": "BAIT_ARTIFACT",
+    "name": "Bait Artifact",
+    "count": 1,
+    "tier": "EPIC",
+    "materials": {
+      "ENCHANTED_COOKED_FISH": 2,
+      "BAIT_RING": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "RAW_FISH",
+      "collection_name": "Raw Cod",
+      "tier": 9,
+      "tier_code": "RAW_FISH_9",
+      "amount_required": 10000
+    }
+  },
   "BAIT_RING": {
     "item_id": "BAIT_RING",
     "name": "Bait Ring",
     "count": 1,
     "tier": "RARE",
     "materials": {
-      "ENCHANTED_INK_SACK": 288
+      "ENCHANTED_RAW_FISH": 128,
+      "BAIT_TALISMAN": 1
     },
     "requirement": {
       "type": "collection",
-      "collection_id": "INK_SACK",
-      "collection_name": "Ink Sac",
-      "tier": 8,
-      "tier_code": "INK_SACK_8",
+      "collection_id": "RAW_FISH",
+      "collection_name": "Raw Cod",
+      "tier": 7,
+      "tier_code": "RAW_FISH_7",
       "amount_required": 2500
+    }
+  },
+  "BAIT_TALISMAN": {
+    "item_id": "BAIT_TALISMAN",
+    "name": "Bait Talisman",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 72
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "RAW_FISH",
+      "collection_name": "Raw Cod",
+      "tier": 6,
+      "tier_code": "RAW_FISH_6",
+      "amount_required": 1000
     }
   },
   "BANNER": {
@@ -1598,11 +1669,11 @@
     },
     "requirement": {
       "type": "collection",
-      "collection_id": "RAW_FISH:3",
-      "collection_name": "Pufferfish",
-      "tier": 2,
-      "tier_code": "RAW_FISH:3_2",
-      "amount_required": 50
+      "collection_id": "RAW_FISH",
+      "collection_name": "Raw Cod",
+      "tier": 1,
+      "tier_code": "RAW_FISH_1",
+      "amount_required": 25
     }
   },
   "BEGINNER_FORAGING_SACK": {
@@ -2395,7 +2466,7 @@
     "count": 1,
     "tier": "UNCOMMON",
     "materials": {
-      "GOLD_BLOCK": 1,
+      "GOLD_INGOT": 9,
       "RAW_FISH": 1,
       "PRISMARINE_CRYSTALS": 1
     },
@@ -2435,7 +2506,7 @@
       "collection_name": "Lily Pad",
       "tier": 2,
       "tier_code": "WATER_LILY_2",
-      "amount_required": 50
+      "amount_required": 100
     }
   },
   "BLOODBADGE": {
@@ -2518,6 +2589,19 @@
       "ENCHANTED_GRILLED_PORK": 32,
       "ENCHANTED_BAKED_POTATO": 64,
       "BLOOD_GOD_CREST": 1
+    },
+    "requirement": null
+  },
+  "BLOOD_INJECTOR": {
+    "item_id": "BLOOD_INJECTOR",
+    "name": "Blood Injector",
+    "count": 1,
+    "tier": "EPIC",
+    "materials": {
+      "ENCHANTED_LEATHER": 128,
+      "EVER_REGENERATING_HEART": 1,
+      "GOLDEN_TOOTH": 64,
+      "ENCHANTED_GOLD_BLOCK": 1
     },
     "requirement": null
   },
@@ -2680,10 +2764,11 @@
     "item_id": "BOOTS_OF_THE_PACK",
     "name": "Boots of the Pack",
     "count": 1,
-    "tier": "EPIC",
+    "tier": "RARE",
     "materials": {
-      "GOLDEN_TOOTH": 2,
-      "ENCHANTED_MUTTON": 64
+      "WOLF_TOOTH": 128,
+      "ENCHANTED_MUTTON": 64,
+      "GROWTH_BOOTS": 1
     },
     "requirement": {
       "type": "slayer",
@@ -2721,6 +2806,173 @@
     "tier": "COMMON",
     "materials": {
       "WOOD": 3
+    },
+    "requirement": null
+  },
+  "BOX_OF_FISHING_BAIT_BASIC": {
+    "item_id": "BOX_OF_FISHING_BAIT_BASIC",
+    "name": "Box of Basic Bait",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 2
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "RAW_FISH",
+      "collection_name": "Raw Cod",
+      "tier": 4,
+      "tier_code": "RAW_FISH_4",
+      "amount_required": 250
+    }
+  },
+  "BOX_OF_FISHING_BAIT_CARROT": {
+    "item_id": "BOX_OF_FISHING_BAIT_CARROT",
+    "name": "Box of Carrot Bait",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 1,
+      "ENCHANTED_CARROT": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "CARROT_ITEM",
+      "collection_name": "Carrot",
+      "tier": 4,
+      "tier_code": "CARROT_ITEM_4",
+      "amount_required": 1750
+    }
+  },
+  "BOX_OF_FISHING_BAIT_COMMON": {
+    "item_id": "BOX_OF_FISHING_BAIT_COMMON",
+    "name": "Box of Common Bait",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 1,
+      "WALKER_SCUTE": 1
+    },
+    "requirement": null
+  },
+  "BOX_OF_FISHING_BAIT_EPIC": {
+    "item_id": "BOX_OF_FISHING_BAIT_EPIC",
+    "name": "Box of Epic Bait",
+    "count": 1,
+    "tier": "EPIC",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 1,
+      "ENDSTONE_ROSE": 1
+    },
+    "requirement": null
+  },
+  "BOX_OF_FISHING_BAIT_FISH": {
+    "item_id": "BOX_OF_FISHING_BAIT_FISH",
+    "name": "Box of Fish Bait",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_RAW_SALMON": 1,
+      "ENCHANTED_RAW_FISH": 2
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "RAW_FISH:1",
+      "collection_name": "Raw Salmon",
+      "tier": 7,
+      "tier_code": "RAW_FISH:1_7",
+      "amount_required": 2500
+    }
+  },
+  "BOX_OF_FISHING_BAIT_ICE": {
+    "item_id": "BOX_OF_FISHING_BAIT_ICE",
+    "name": "Box of Ice Bait",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 1,
+      "ENCHANTED_ICE": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "ICE",
+      "collection_name": "Ice",
+      "tier": 4,
+      "tier_code": "ICE_4",
+      "amount_required": 500
+    }
+  },
+  "BOX_OF_FISHING_BAIT_LEGENDARY": {
+    "item_id": "BOX_OF_FISHING_BAIT_LEGENDARY",
+    "name": "Box of Legendary Bait",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 1,
+      "GLISTENING_SCALE": 1
+    },
+    "requirement": null
+  },
+  "BOX_OF_FISHING_BAIT_MYTHIC": {
+    "item_id": "BOX_OF_FISHING_BAIT_MYTHIC",
+    "name": "Box of Mythic Bait",
+    "count": 1,
+    "tier": "MYTHIC",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 1,
+      "HYDRA_HEART": 1
+    },
+    "requirement": null
+  },
+  "BOX_OF_FISHING_BAIT_RARE": {
+    "item_id": "BOX_OF_FISHING_BAIT_RARE",
+    "name": "Box of Rare Bait",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 1,
+      "LEECH_SUCKER": 1
+    },
+    "requirement": null
+  },
+  "BOX_OF_FISHING_BAIT_SPOOKY": {
+    "item_id": "BOX_OF_FISHING_BAIT_SPOOKY",
+    "name": "Box of Spooky Bait",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 1,
+      "ENCHANTED_PUMPKIN": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "PUMPKIN",
+      "collection_name": "Pumpkin",
+      "tier": 4,
+      "tier_code": "PUMPKIN_4",
+      "amount_required": 1000
+    }
+  },
+  "BOX_OF_FISHING_BAIT_UNCOMMON": {
+    "item_id": "BOX_OF_FISHING_BAIT_UNCOMMON",
+    "name": "Box of Uncommon Bait",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 1,
+      "SOGGY_SKULL": 1
+    },
+    "requirement": null
+  },
+  "BOX_OF_FISHING_BAIT_WHALE": {
+    "item_id": "BOX_OF_FISHING_BAIT_WHALE",
+    "name": "Box of Whale Bait",
+    "count": 1,
+    "tier": "MYTHIC",
+    "materials": {
+      "GLISTENING_SCALE": 1,
+      "ENCHANTED_RAW_FISH": 1,
+      "HYDRA_HEART": 1
     },
     "requirement": null
   },
@@ -2883,30 +3135,26 @@
       "LOTUS_WATER_ORB": 1
     },
     "requirement": {
-      "type": "collection",
-      "collection_id": "WATER_LILY",
-      "collection_name": "Lily Pad",
-      "tier": 11,
-      "tier_code": "WATER_LILY_11",
-      "amount_required": 50000
+      "type": "other",
+      "name": "Lily Pad XI"
     }
   },
   "BUDGET_HOPPER": {
     "item_id": "BUDGET_HOPPER",
-    "name": "Budget Hopper",
+    "name": "Golden Hopper",
     "count": 1,
     "tier": "UNCOMMON",
     "materials": {
-      "ENCHANTED_IRON": 5,
+      "ENCHANTED_GOLD": 5,
       "CHEST": 1
     },
     "requirement": {
       "type": "collection",
-      "collection_id": "IRON_INGOT",
-      "collection_name": "Iron Ingot",
-      "tier": 5,
-      "tier_code": "IRON_INGOT_5",
-      "amount_required": 2500
+      "collection_id": "GOLD_INGOT",
+      "collection_name": "Gold Ingot",
+      "tier": 4,
+      "tier_code": "GOLD_INGOT_4",
+      "amount_required": 1000
     }
   },
   "ENCHANTMENT_BUG_BLENDER_1": {
@@ -4202,16 +4450,16 @@
     "count": 1,
     "tier": "RARE",
     "materials": {
-      "ENCHANTED_WATER_LILY": 8,
+      "ENCHANTED_WATER_LILY": 64,
       "CHALLENGE_ROD": 1
     },
     "requirement": {
       "type": "collection",
       "collection_id": "WATER_LILY",
       "collection_name": "Lily Pad",
-      "tier": 7,
-      "tier_code": "WATER_LILY_7",
-      "amount_required": 3000
+      "tier": 6,
+      "tier_code": "WATER_LILY_6",
+      "amount_required": 2500
     }
   },
   "CHEST": {
@@ -4228,10 +4476,11 @@
     "item_id": "CHESTPLATE_OF_THE_PACK",
     "name": "Chestplate of the Pack",
     "count": 1,
-    "tier": "EPIC",
+    "tier": "RARE",
     "materials": {
-      "ENCHANTED_MUTTON": 128,
-      "GOLDEN_TOOTH": 4
+      "WOLF_TOOTH": 128,
+      "ENCHANTED_MUTTON": 64,
+      "GROWTH_CHESTPLATE": 1
     },
     "requirement": {
       "type": "slayer",
@@ -5443,14 +5692,169 @@
     },
     "requirement": null
   },
+  "COD_GENERATOR_1": {
+    "item_id": "COD_GENERATOR_1",
+    "name": "Cod Minion I",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "RAW_FISH": 64,
+      "FISHING_ROD": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "RAW_FISH",
+      "collection_name": "Raw Cod",
+      "tier": 1,
+      "tier_code": "RAW_FISH_1",
+      "amount_required": 25
+    }
+  },
+  "COD_GENERATOR_10": {
+    "item_id": "COD_GENERATOR_10",
+    "name": "Cod Minion X",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 512,
+      "COD_GENERATOR_9": 1
+    },
+    "requirement": null
+  },
+  "COD_GENERATOR_11": {
+    "item_id": "COD_GENERATOR_11",
+    "name": "Cod Minion XI",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_COOKED_FISH": 8,
+      "COD_GENERATOR_10": 1
+    },
+    "requirement": null
+  },
+  "COD_GENERATOR_12": {
+    "item_id": "COD_GENERATOR_12",
+    "name": "Cod Minion XII",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "COD_GENERATOR_11": 1,
+      "GENERATOR_UPGRADE_STONE_FISHING_12": 1
+    },
+    "requirement": null
+  },
+  "COD_GENERATOR_2": {
+    "item_id": "COD_GENERATOR_2",
+    "name": "Cod Minion II",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "RAW_FISH": 128,
+      "COD_GENERATOR_1": 1
+    },
+    "requirement": null
+  },
+  "COD_GENERATOR_3": {
+    "item_id": "COD_GENERATOR_3",
+    "name": "Cod Minion III",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "RAW_FISH": 256,
+      "COD_GENERATOR_2": 1
+    },
+    "requirement": null
+  },
+  "COD_GENERATOR_4": {
+    "item_id": "COD_GENERATOR_4",
+    "name": "Cod Minion IV",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "RAW_FISH": 512,
+      "COD_GENERATOR_3": 1
+    },
+    "requirement": null
+  },
+  "COD_GENERATOR_5": {
+    "item_id": "COD_GENERATOR_5",
+    "name": "Cod Minion V",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 8,
+      "COD_GENERATOR_4": 1
+    },
+    "requirement": null
+  },
+  "COD_GENERATOR_6": {
+    "item_id": "COD_GENERATOR_6",
+    "name": "Cod Minion VI",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 24,
+      "COD_GENERATOR_5": 1
+    },
+    "requirement": null
+  },
+  "COD_GENERATOR_7": {
+    "item_id": "COD_GENERATOR_7",
+    "name": "Cod Minion VII",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 64,
+      "COD_GENERATOR_6": 1
+    },
+    "requirement": null
+  },
+  "COD_GENERATOR_8": {
+    "item_id": "COD_GENERATOR_8",
+    "name": "Cod Minion VIII",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 128,
+      "COD_GENERATOR_7": 1
+    },
+    "requirement": null
+  },
+  "COD_GENERATOR_9": {
+    "item_id": "COD_GENERATOR_9",
+    "name": "Cod Minion IX",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 256,
+      "COD_GENERATOR_8": 1
+    },
+    "requirement": null
+  },
+  "COD_SINKER": {
+    "item_id": "COD_SINKER",
+    "name": "Cod Sinker",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 3
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "RAW_FISH",
+      "collection_name": "Raw Cod",
+      "tier": 5,
+      "tier_code": "RAW_FISH_5",
+      "amount_required": 500
+    }
+  },
   "COIN_TALISMAN": {
     "item_id": "COIN_TALISMAN",
     "name": "Talisman of Coins",
     "count": 1,
     "tier": "COMMON",
     "materials": {
-      "EMERALD": 20,
-      "GOLD_INGOT": 5
+      "EMERALD": 128
     },
     "requirement": {
       "type": "collection",
@@ -5478,16 +5882,16 @@
     "count": 1,
     "tier": "COMMON",
     "materials": {
-      "ENCHANTED_WATER_LILY": 2,
-      "ENCHANTED_RAW_FISH": 1
+      "WATER_LILY": 128,
+      "RUSTY_COIN": 1
     },
     "requirement": {
       "type": "collection",
       "collection_id": "WATER_LILY",
       "collection_name": "Lily Pad",
-      "tier": 5,
-      "tier_code": "WATER_LILY_5",
-      "amount_required": 500
+      "tier": 3,
+      "tier_code": "WATER_LILY_3",
+      "amount_required": 250
     }
   },
   "COMPACTED_MOONFLOWER": {
@@ -5619,8 +6023,8 @@
       "type": "collection",
       "collection_id": "WATER_LILY",
       "collection_name": "Lily Pad",
-      "tier": 10,
-      "tier_code": "WATER_LILY_10",
+      "tier": 9,
+      "tier_code": "WATER_LILY_9",
       "amount_required": 25000
     }
   },
@@ -5648,6 +6052,228 @@
     },
     "requirement": null
   },
+  "COPPER_AXE": {
+    "item_id": "COPPER_AXE",
+    "name": "Copper Axe",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "COPPER_INGOT": 3,
+      "STICK": 2
+    },
+    "requirement": null
+  },
+  "COPPER_BLOCK": {
+    "item_id": "COPPER_BLOCK",
+    "name": "Block of Copper",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "COPPER_INGOT": 9
+    },
+    "requirement": null
+  },
+  "COPPER_CHESTPLATE": {
+    "item_id": "COPPER_CHESTPLATE",
+    "name": "Copper Chestplate",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "COPPER_INGOT": 8
+    },
+    "requirement": null
+  },
+  "COPPER_GENERATOR_1": {
+    "item_id": "COPPER_GENERATOR_1",
+    "name": "Copper Minion I",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "COPPER_INGOT": 80,
+      "WOOD_PICKAXE": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "COPPER_INGOT",
+      "collection_name": "Copper Ingot",
+      "tier": 1,
+      "tier_code": "COPPER_INGOT_1",
+      "amount_required": 50
+    }
+  },
+  "COPPER_GENERATOR_10": {
+    "item_id": "COPPER_GENERATOR_10",
+    "name": "Copper Minion X",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_COPPER_INGOT": 512,
+      "COPPER_GENERATOR_9": 1
+    },
+    "requirement": null
+  },
+  "COPPER_GENERATOR_11": {
+    "item_id": "COPPER_GENERATOR_11",
+    "name": "Copper Minion XI",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_COPPER_BLOCK": 8,
+      "COPPER_GENERATOR_10": 1
+    },
+    "requirement": null
+  },
+  "COPPER_GENERATOR_2": {
+    "item_id": "COPPER_GENERATOR_2",
+    "name": "Copper Minion II",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "COPPER_INGOT": 160,
+      "COPPER_GENERATOR_1": 1
+    },
+    "requirement": null
+  },
+  "COPPER_GENERATOR_3": {
+    "item_id": "COPPER_GENERATOR_3",
+    "name": "Copper Minion III",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "COPPER_INGOT": 320,
+      "COPPER_GENERATOR_2": 1
+    },
+    "requirement": null
+  },
+  "COPPER_GENERATOR_4": {
+    "item_id": "COPPER_GENERATOR_4",
+    "name": "Copper Minion IV",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "COPPER_INGOT": 512,
+      "COPPER_GENERATOR_3": 1
+    },
+    "requirement": null
+  },
+  "COPPER_GENERATOR_5": {
+    "item_id": "COPPER_GENERATOR_5",
+    "name": "Copper Minion V",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_COPPER_INGOT": 8,
+      "COPPER_GENERATOR_4": 1
+    },
+    "requirement": null
+  },
+  "COPPER_GENERATOR_6": {
+    "item_id": "COPPER_GENERATOR_6",
+    "name": "Copper Minion VI",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_COPPER_INGOT": 24,
+      "COPPER_GENERATOR_5": 1
+    },
+    "requirement": null
+  },
+  "COPPER_GENERATOR_7": {
+    "item_id": "COPPER_GENERATOR_7",
+    "name": "Copper Minion VII",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_COPPER_INGOT": 64,
+      "COPPER_GENERATOR_6": 1
+    },
+    "requirement": null
+  },
+  "COPPER_GENERATOR_8": {
+    "item_id": "COPPER_GENERATOR_8",
+    "name": "Copper Minion VIII",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_COPPER_INGOT": 128,
+      "COPPER_GENERATOR_7": 1
+    },
+    "requirement": null
+  },
+  "COPPER_GENERATOR_9": {
+    "item_id": "COPPER_GENERATOR_9",
+    "name": "Copper Minion IX",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_COPPER_INGOT": 256,
+      "COPPER_GENERATOR_8": 1
+    },
+    "requirement": null
+  },
+  "COPPER_HELMET": {
+    "item_id": "COPPER_HELMET",
+    "name": "Copper Helmet",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "COPPER_INGOT": 5
+    },
+    "requirement": null
+  },
+  "COPPER_HOE": {
+    "item_id": "COPPER_HOE",
+    "name": "Copper Hoe",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "COPPER_INGOT": 2,
+      "STICK": 2
+    },
+    "requirement": null
+  },
+  "COPPER_INGOT": {
+    "item_id": "COPPER_INGOT",
+    "name": "Copper Ingot",
+    "count": 9,
+    "tier": "COMMON",
+    "materials": {
+      "COPPER_BLOCK": 1
+    },
+    "requirement": null
+  },
+  "COPPER_LEGGINGS": {
+    "item_id": "COPPER_LEGGINGS",
+    "name": "Copper Leggings",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "COPPER_INGOT": 7
+    },
+    "requirement": null
+  },
+  "COPPER_SPADE": {
+    "item_id": "COPPER_SPADE",
+    "name": "Copper Shovel",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "COPPER_INGOT": 1,
+      "STICK": 2
+    },
+    "requirement": null
+  },
+  "COPPER_SWORD": {
+    "item_id": "COPPER_SWORD",
+    "name": "Copper Sword",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "COPPER_INGOT": 2,
+      "STICK": 1
+    },
+    "requirement": null
+  },
   "CORNUCOPIA_CRYSTAL": {
     "item_id": "CORNUCOPIA_CRYSTAL",
     "name": "Cornucopia Crystal",
@@ -5662,7 +6288,7 @@
   "CORRUPTED_BAIT": {
     "item_id": "CORRUPTED_BAIT",
     "name": "Corrupted Bait",
-    "count": 1,
+    "count": 16,
     "tier": "COMMON",
     "materials": {
       "CORRUPTED_FRAGMENT": 1,
@@ -6216,6 +6842,24 @@
     },
     "requirement": null
   },
+  "CROSSGUARD_POLISH": {
+    "item_id": "CROSSGUARD_POLISH",
+    "name": "Crossguard Polish",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_DIAMOND": 32,
+      "ENCHANTED_SLIME_BALL": 4
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "DIAMOND",
+      "collection_name": "Diamond",
+      "tier": 6,
+      "tier_code": "DIAMOND_6",
+      "amount_required": 5000
+    }
+  },
   "CROWN_OF_AVARICE": {
     "item_id": "CROWN_OF_AVARICE",
     "name": "Crown of Avarice",
@@ -6531,24 +7175,6 @@
       "tier": 8,
       "tier_code": "ENDER_STONE_8",
       "amount_required": 15000
-    }
-  },
-  "DARK_BAIT": {
-    "item_id": "DARK_BAIT",
-    "name": "Dark Bait",
-    "count": 1,
-    "tier": "COMMON",
-    "materials": {
-      "INK_SACK": 1,
-      "RAW_FISH": 1
-    },
-    "requirement": {
-      "type": "collection",
-      "collection_id": "INK_SACK",
-      "collection_name": "Ink Sac",
-      "tier": 2,
-      "tier_code": "INK_SACK_2",
-      "amount_required": 40
     }
   },
   "DARK_OAK_DOOR_ITEM": {
@@ -6955,9 +7581,9 @@
       "type": "collection",
       "collection_id": "SAND",
       "collection_name": "Sand",
-      "tier": 4,
-      "tier_code": "SAND_4",
-      "amount_required": 500
+      "tier": 5,
+      "tier_code": "SAND_5",
+      "amount_required": 2500
     }
   },
   "DESERT_ISLAND": {
@@ -7089,6 +7715,24 @@
       "DIAMOND": 8
     },
     "requirement": null
+  },
+  "DIAMOND_FLESH": {
+    "item_id": "DIAMOND_FLESH",
+    "name": "Diamond Flesh",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_DIAMOND_BLOCK": 4,
+      "ENCHANTED_ROTTEN_FLESH": 64
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "DIAMOND",
+      "collection_name": "Diamond",
+      "tier": 8,
+      "tier_code": "DIAMOND_8",
+      "amount_required": 25000
+    }
   },
   "DIAMOND_GENERATOR_1": {
     "item_id": "DIAMOND_GENERATOR_1",
@@ -7424,9 +8068,9 @@
       "type": "collection",
       "collection_id": "DIAMOND",
       "collection_name": "Diamond",
-      "tier": 6,
-      "tier_code": "DIAMOND_6",
-      "amount_required": 5000
+      "tier": 3,
+      "tier_code": "DIAMOND_3",
+      "amount_required": 250
     }
   },
   "DIAMOND_SWORD": {
@@ -7476,6 +8120,24 @@
       "GRAVEL": 2
     },
     "requirement": null
+  },
+  "DIRT_BOTTLE": {
+    "item_id": "DIRT_BOTTLE",
+    "name": "Bottle of Sand",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_GLASS": 3,
+      "SAND": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "SAND",
+      "collection_name": "Sand",
+      "tier": 9,
+      "tier_code": "SAND_9",
+      "amount_required": 50000
+    }
   },
   "DISCRITE": {
     "item_id": "DISCRITE",
@@ -7712,7 +8374,7 @@
     "tier": "RARE",
     "materials": {
       "ENCHANTED_MUTTON": 18,
-      "GOLDEN_TOOTH": 18
+      "WOLF_TOOTH": 32
     },
     "requirement": {
       "type": "slayer",
@@ -7773,7 +8435,7 @@
   },
   "EMERALD_ARMOR_BOOTS": {
     "item_id": "EMERALD_ARMOR_BOOTS",
-    "name": "Emerald Armor Boots",
+    "name": "Emerald Boots",
     "count": 1,
     "tier": "EPIC",
     "materials": {
@@ -7785,12 +8447,12 @@
       "collection_name": "Emerald",
       "tier": 9,
       "tier_code": "EMERALD_9",
-      "amount_required": 100000
+      "amount_required": 50000
     }
   },
   "EMERALD_ARMOR_CHESTPLATE": {
     "item_id": "EMERALD_ARMOR_CHESTPLATE",
-    "name": "Emerald Armor Chestplate",
+    "name": "Emerald Chestplate",
     "count": 1,
     "tier": "EPIC",
     "materials": {
@@ -7802,12 +8464,12 @@
       "collection_name": "Emerald",
       "tier": 9,
       "tier_code": "EMERALD_9",
-      "amount_required": 100000
+      "amount_required": 50000
     }
   },
   "EMERALD_ARMOR_HELMET": {
     "item_id": "EMERALD_ARMOR_HELMET",
-    "name": "Emerald Armor Helmet",
+    "name": "Emerald Helmet",
     "count": 1,
     "tier": "EPIC",
     "materials": {
@@ -7819,12 +8481,12 @@
       "collection_name": "Emerald",
       "tier": 9,
       "tier_code": "EMERALD_9",
-      "amount_required": 100000
+      "amount_required": 50000
     }
   },
   "EMERALD_ARMOR_LEGGINGS": {
     "item_id": "EMERALD_ARMOR_LEGGINGS",
-    "name": "Emerald Armor Leggings",
+    "name": "Emerald Leggings",
     "count": 1,
     "tier": "EPIC",
     "materials": {
@@ -7836,7 +8498,7 @@
       "collection_name": "Emerald",
       "tier": 9,
       "tier_code": "EMERALD_9",
-      "amount_required": 100000
+      "amount_required": 50000
     }
   },
   "EMERALD_ARTIFACT": {
@@ -7866,7 +8528,7 @@
       "collection_name": "Emerald",
       "tier": 8,
       "tier_code": "EMERALD_8",
-      "amount_required": 50000
+      "amount_required": 25000
     }
   },
   "EMERALD_BLOCK": {
@@ -8083,7 +8745,25 @@
     "count": 1,
     "tier": "UNCOMMON",
     "materials": {
-      "ENCHANTED_EMERALD": 32
+      "ENCHANTED_EMERALD": 64,
+      "EMERALD_TALISMAN": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "EMERALD",
+      "collection_name": "Emerald",
+      "tier": 7,
+      "tier_code": "EMERALD_7",
+      "amount_required": 10000
+    }
+  },
+  "EMERALD_TALISMAN": {
+    "item_id": "EMERALD_TALISMAN",
+    "name": "Emerald Talisman",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "ENCHANTED_EMERALD": 18
     },
     "requirement": {
       "type": "collection",
@@ -8091,7 +8771,7 @@
       "collection_name": "Emerald",
       "tier": 5,
       "tier_code": "EMERALD_5",
-      "amount_required": 5000
+      "amount_required": 2500
     }
   },
   "EMPEROR_ARTIFACT": {
@@ -8435,7 +9115,7 @@
   },
   "ENCHANTED_CLAY_BLOCK": {
     "item_id": "ENCHANTED_CLAY_BLOCK",
-    "name": "Enchanted Clay Block",
+    "name": "Enchanted Clay",
     "count": 1,
     "tier": "RARE",
     "materials": {
@@ -8513,9 +9193,9 @@
       "type": "collection",
       "collection_id": "COBBLESTONE",
       "collection_name": "Cobblestone",
-      "tier": 4,
-      "tier_code": "COBBLESTONE_4",
-      "amount_required": 1000
+      "tier": 3,
+      "tier_code": "COBBLESTONE_3",
+      "amount_required": 250
     }
   },
   "ENCHANTED_COCOA": {
@@ -8559,7 +9239,7 @@
       "collection_name": "Raw Cod",
       "tier": 8,
       "tier_code": "RAW_FISH_8",
-      "amount_required": 15000
+      "amount_required": 5000
     }
   },
   "ENCHANTED_COOKED_MUTTON": {
@@ -8577,6 +9257,23 @@
       "tier": 8,
       "tier_code": "MUTTON_8",
       "amount_required": 25000
+    }
+  },
+  "ENCHANTED_COOKED_PUFFERFISH": {
+    "item_id": "ENCHANTED_COOKED_PUFFERFISH",
+    "name": "Enchanted Cooked Pufferfish",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_PUFFERFISH": 160
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "RAW_FISH:3",
+      "collection_name": "Pufferfish",
+      "tier": 7,
+      "tier_code": "RAW_FISH:3_7",
+      "amount_required": 2400
     }
   },
   "ENCHANTED_COOKED_RABBIT": {
@@ -8613,6 +9310,23 @@
       "amount_required": 5000
     }
   },
+  "ENCHANTED_COOKED_TROPICAL_FISH": {
+    "item_id": "ENCHANTED_COOKED_TROPICAL_FISH",
+    "name": "Enchanted Cooked Tropical Fish",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_CLOWNFISH": 160
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "RAW_FISH:2",
+      "collection_name": "Tropical Fish",
+      "tier": 7,
+      "tier_code": "RAW_FISH:2_7",
+      "amount_required": 800
+    }
+  },
   "ENCHANTED_COOKIE": {
     "item_id": "ENCHANTED_COOKIE",
     "name": "Enchanted Cookie",
@@ -8628,6 +9342,40 @@
       "tier": 6,
       "tier_code": "INK_SACK:3_6",
       "amount_required": 10000
+    }
+  },
+  "ENCHANTED_COPPER_BLOCK": {
+    "item_id": "ENCHANTED_COPPER_BLOCK",
+    "name": "Enchanted Copper Block",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_COPPER_INGOT": 160
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "COPPER_INGOT",
+      "collection_name": "Copper Ingot",
+      "tier": 7,
+      "tier_code": "COPPER_INGOT_7",
+      "amount_required": 10000
+    }
+  },
+  "ENCHANTED_COPPER_INGOT": {
+    "item_id": "ENCHANTED_COPPER_INGOT",
+    "name": "Enchanted Copper Ingot",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "COPPER_INGOT": 160
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "COPPER_INGOT",
+      "collection_name": "Copper Ingot",
+      "tier": 3,
+      "tier_code": "COPPER_INGOT_3",
+      "amount_required": 250
     }
   },
   "ENCHANTED_DANDELION": {
@@ -8669,9 +9417,9 @@
       "type": "collection",
       "collection_id": "DIAMOND",
       "collection_name": "Diamond",
-      "tier": 4,
-      "tier_code": "DIAMOND_4",
-      "amount_required": 1000
+      "tier": 3,
+      "tier_code": "DIAMOND_3",
+      "amount_required": 250
     }
   },
   "ENCHANTED_DIAMOND_BLOCK": {
@@ -8686,9 +9434,9 @@
       "type": "collection",
       "collection_id": "DIAMOND",
       "collection_name": "Diamond",
-      "tier": 8,
-      "tier_code": "DIAMOND_8",
-      "amount_required": 25000
+      "tier": 7,
+      "tier_code": "DIAMOND_7",
+      "amount_required": 10000
     }
   },
   "ENCHANTED_EGG": {
@@ -8720,9 +9468,9 @@
       "type": "collection",
       "collection_id": "EMERALD",
       "collection_name": "Emerald",
-      "tier": 4,
-      "tier_code": "EMERALD_4",
-      "amount_required": 1000
+      "tier": 3,
+      "tier_code": "EMERALD_3",
+      "amount_required": 250
     }
   },
   "ENCHANTED_EMERALD_BLOCK": {
@@ -8739,7 +9487,7 @@
       "collection_name": "Emerald",
       "tier": 7,
       "tier_code": "EMERALD_7",
-      "amount_required": 30000
+      "amount_required": 10000
     }
   },
   "ENCHANTED_ENDER_PEARL": {
@@ -8916,6 +9664,23 @@
       "amount_required": 1000
     }
   },
+  "ENCHANTED_GLASS": {
+    "item_id": "ENCHANTED_GLASS",
+    "name": "Enchanted Glass",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_SAND": 160
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "SAND",
+      "collection_name": "Sand",
+      "tier": 7,
+      "tier_code": "SAND_7",
+      "amount_required": 10000
+    }
+  },
   "ENCHANTED_GLISTERING_MELON": {
     "item_id": "ENCHANTED_GLISTERING_MELON",
     "name": "Enchanted Glistering Melon Slice",
@@ -8979,9 +9744,9 @@
       "type": "collection",
       "collection_id": "GOLD_INGOT",
       "collection_name": "Gold Ingot",
-      "tier": 5,
-      "tier_code": "GOLD_INGOT_5",
-      "amount_required": 1000
+      "tier": 3,
+      "tier_code": "GOLD_INGOT_3",
+      "amount_required": 250
     }
   },
   "ENCHANTED_GOLDEN_CARROT": {
@@ -9013,8 +9778,8 @@
       "type": "collection",
       "collection_id": "GOLD_INGOT",
       "collection_name": "Gold Ingot",
-      "tier": 8,
-      "tier_code": "GOLD_INGOT_8",
+      "tier": 7,
+      "tier_code": "GOLD_INGOT_7",
       "amount_required": 10000
     }
   },
@@ -9139,20 +9904,20 @@
   },
   "ENCHANTED_HOPPER": {
     "item_id": "ENCHANTED_HOPPER",
-    "name": "Enchanted Hopper",
+    "name": "Enchanted Golden Hopper",
     "count": 1,
     "tier": "RARE",
     "materials": {
-      "ENCHANTED_IRON_BLOCK": 5,
+      "ENCHANTED_GOLD_BLOCK": 5,
       "BUDGET_HOPPER": 1
     },
     "requirement": {
       "type": "collection",
-      "collection_id": "IRON_INGOT",
-      "collection_name": "Iron Ingot",
-      "tier": 9,
-      "tier_code": "IRON_INGOT_9",
-      "amount_required": 50000
+      "collection_id": "GOLD_INGOT",
+      "collection_name": "Gold Ingot",
+      "tier": 8,
+      "tier_code": "GOLD_INGOT_8",
+      "amount_required": 25000
     }
   },
   "ENCHANTED_HUGE_MUSHROOM_1": {
@@ -9206,6 +9971,23 @@
       "amount_required": 500
     }
   },
+  "ENCHANTED_INK_PUDDLE": {
+    "item_id": "ENCHANTED_INK_PUDDLE",
+    "name": "Enchanted Ink Puddle",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_INK_SACK": 160
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "INK_SACK",
+      "collection_name": "Ink Sac",
+      "tier": 7,
+      "tier_code": "INK_SACK_7",
+      "amount_required": 1500
+    }
+  },
   "ENCHANTED_INK_SACK": {
     "item_id": "ENCHANTED_INK_SACK",
     "name": "Enchanted Ink Sac",
@@ -9235,9 +10017,9 @@
       "type": "collection",
       "collection_id": "IRON_INGOT",
       "collection_name": "Iron Ingot",
-      "tier": 4,
-      "tier_code": "IRON_INGOT_4",
-      "amount_required": 1000
+      "tier": 3,
+      "tier_code": "IRON_INGOT_3",
+      "amount_required": 250
     }
   },
   "ENCHANTED_IRON_BLOCK": {
@@ -9304,9 +10086,9 @@
       "type": "collection",
       "collection_id": "INK_SACK:4",
       "collection_name": "Lapis Lazuli",
-      "tier": 4,
-      "tier_code": "INK_SACK:4_4",
-      "amount_required": 2000
+      "tier": 2,
+      "tier_code": "INK_SACK:4_2",
+      "amount_required": 500
     }
   },
   "ENCHANTED_LAPIS_LAZULI_BLOCK": {
@@ -9339,9 +10121,9 @@
       "type": "collection",
       "collection_id": "COAL",
       "collection_name": "Coal",
-      "tier": 8,
-      "tier_code": "COAL_8",
-      "amount_required": 25000
+      "tier": 7,
+      "tier_code": "COAL_7",
+      "amount_required": 10000
     }
   },
   "ENCHANTED_LEATHER": {
@@ -9694,7 +10476,7 @@
       "collection_name": "Prismarine Crystals",
       "tier": 3,
       "tier_code": "PRISMARINE_CRYSTALS_3",
-      "amount_required": 50
+      "amount_required": 75
     }
   },
   "ENCHANTED_PRISMARINE_SHARD": {
@@ -9711,7 +10493,7 @@
       "collection_name": "Prismarine Shard",
       "tier": 3,
       "tier_code": "PRISMARINE_SHARD_3",
-      "amount_required": 50
+      "amount_required": 75
     }
   },
   "ENCHANTED_PUFFERFISH": {
@@ -9726,9 +10508,9 @@
       "type": "collection",
       "collection_id": "RAW_FISH:3",
       "collection_name": "Pufferfish",
-      "tier": 4,
-      "tier_code": "RAW_FISH:3_4",
-      "amount_required": 150
+      "tier": 3,
+      "tier_code": "RAW_FISH:3_3",
+      "amount_required": 100
     }
   },
   "ENCHANTED_PUMPKIN": {
@@ -9743,9 +10525,9 @@
       "type": "collection",
       "collection_id": "PUMPKIN",
       "collection_name": "Pumpkin",
-      "tier": 3,
-      "tier_code": "PUMPKIN_3",
-      "amount_required": 250
+      "tier": 4,
+      "tier_code": "PUMPKIN_4",
+      "amount_required": 1000
     }
   },
   "ENCHANTED_QUARTZ": {
@@ -9879,9 +10661,9 @@
       "type": "collection",
       "collection_id": "RAW_FISH",
       "collection_name": "Raw Cod",
-      "tier": 6,
-      "tier_code": "RAW_FISH_6",
-      "amount_required": 1000
+      "tier": 4,
+      "tier_code": "RAW_FISH_4",
+      "amount_required": 250
     }
   },
   "ENCHANTED_RAW_SALMON": {
@@ -9930,9 +10712,9 @@
       "type": "collection",
       "collection_id": "REDSTONE",
       "collection_name": "Redstone Dust",
-      "tier": 7,
-      "tier_code": "REDSTONE_7",
-      "amount_required": 25000
+      "tier": 5,
+      "tier_code": "REDSTONE_5",
+      "amount_required": 2500
     }
   },
   "ENCHANTED_REDSTONE_LAMP": {
@@ -10050,9 +10832,9 @@
       "type": "collection",
       "collection_id": "SAND",
       "collection_name": "Sand",
-      "tier": 5,
-      "tier_code": "SAND_5",
-      "amount_required": 1000
+      "tier": 3,
+      "tier_code": "SAND_3",
+      "amount_required": 250
     }
   },
   "ENCHANTED_SEA_LUMIES": {
@@ -10176,15 +10958,15 @@
     "count": 1,
     "tier": "UNCOMMON",
     "materials": {
-      "SPONGE": 40
+      "SPONGE": 160
     },
     "requirement": {
       "type": "collection",
       "collection_id": "SPONGE",
       "collection_name": "Sponge",
-      "tier": 4,
-      "tier_code": "SPONGE_4",
-      "amount_required": 250
+      "tier": 3,
+      "tier_code": "SPONGE_3",
+      "amount_required": 100
     }
   },
   "ENCHANTED_SPRUCE_LOG": {
@@ -10337,9 +11119,9 @@
       "type": "collection",
       "collection_id": "GOLD_INGOT",
       "collection_name": "Gold Ingot",
-      "tier": 10,
-      "tier_code": "GOLD_INGOT_10",
-      "amount_required": 500000
+      "tier": 9,
+      "tier_code": "GOLD_INGOT_9",
+      "amount_required": 50000
     }
   },
   "ENCHANTED_TITANIUM": {
@@ -10437,7 +11219,7 @@
       "collection_name": "Lily Pad",
       "tier": 4,
       "tier_code": "WATER_LILY_4",
-      "amount_required": 200
+      "amount_required": 500
     }
   },
   "ENCHANTED_WET_SPONGE": {
@@ -10446,7 +11228,7 @@
     "count": 1,
     "tier": "RARE",
     "materials": {
-      "ENCHANTED_SPONGE": 40
+      "ENCHANTED_SPONGE": 160
     },
     "requirement": {
       "type": "collection",
@@ -10454,7 +11236,7 @@
       "collection_name": "Sponge",
       "tier": 7,
       "tier_code": "SPONGE_7",
-      "amount_required": 1500
+      "amount_required": 2500
     }
   },
   "ENCHANTED_WHEAT": {
@@ -10956,6 +11738,25 @@
       "amount_required": 50
     }
   },
+  "ENDLESS_BUSHEL": {
+    "item_id": "ENDLESS_BUSHEL",
+    "name": "Endless Bushel",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_GOLD": 2,
+      "GOLDEN_APPLE": 64,
+      "ENCHANTED_GOLD_BLOCK": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "GOLD_INGOT",
+      "collection_name": "Gold Ingot",
+      "tier": 7,
+      "tier_code": "GOLD_INGOT_7",
+      "amount_required": 10000
+    }
+  },
   "END_BIOME_STICK": {
     "item_id": "END_BIOME_STICK",
     "name": "End Biome Stick",
@@ -11059,6 +11860,24 @@
       "amount_required": 25
     }
   },
+  "EPIC_HOOK": {
+    "item_id": "EPIC_HOOK",
+    "name": "Epic Hook",
+    "count": 1,
+    "tier": "EPIC",
+    "materials": {
+      "CONDENSED_WATER_LILY": 2,
+      "ALLIGATOR_SKIN": 16
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "WATER_LILY",
+      "collection_name": "Lily Pad",
+      "tier": 9,
+      "tier_code": "WATER_LILY_9",
+      "amount_required": 25000
+    }
+  },
   "ETERNAL_HOOF": {
     "item_id": "ETERNAL_HOOF",
     "name": "Eternal Hoof",
@@ -11085,6 +11904,18 @@
       "level": 7,
       "name": "Enderman Slayer 7"
     }
+  },
+  "ETHOLOGIST_ARTIFACT": {
+    "item_id": "ETHOLOGIST_ARTIFACT",
+    "name": "Ethologist Artifact",
+    "count": 1,
+    "tier": "EPIC",
+    "materials": {
+      "GOLDEN_TOOTH": 448,
+      "EVER_REGENERATING_HEART": 1,
+      "HUNTER_RING": 1
+    },
+    "requirement": null
   },
   "EVERBURNING_FLAME": {
     "item_id": "EVERBURNING_FLAME",
@@ -11149,15 +11980,33 @@
     "count": 1,
     "tier": "EPIC",
     "materials": {
-      "ENCHANTED_LAPIS_LAZULI_BLOCK": 9
+      "ENCHANTED_LAPIS_LAZULI_BLOCK": 8,
+      "EXPERIENCE_RING": 1
     },
     "requirement": {
       "type": "collection",
       "collection_id": "INK_SACK:4",
       "collection_name": "Lapis Lazuli",
-      "tier": 9,
-      "tier_code": "INK_SACK:4_9",
-      "amount_required": 150000
+      "tier": 7,
+      "tier_code": "INK_SACK:4_7",
+      "amount_required": 50000
+    }
+  },
+  "EXPERIENCE_RING": {
+    "item_id": "EXPERIENCE_RING",
+    "name": "Experience Ring",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_LAPIS_LAZULI": 72
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "INK_SACK:4",
+      "collection_name": "Lapis Lazuli",
+      "tier": 5,
+      "tier_code": "INK_SACK:4_5",
+      "amount_required": 12500
     }
   },
   "EXPERIMENTATION_TABLE": {
@@ -11222,6 +12071,24 @@
       "amount_required": 1000
     }
   },
+  "EXPOSED_POCKET_LIGHTNING_ROD": {
+    "item_id": "EXPOSED_POCKET_LIGHTNING_ROD",
+    "name": "Exposed Pocket Lightning Rod",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_COPPER_BLOCK": 4,
+      "POCKET_LIGHTNING_ROD": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "COPPER_INGOT",
+      "collection_name": "Copper Ingot",
+      "tier": 7,
+      "tier_code": "COPPER_INGOT_7",
+      "amount_required": 10000
+    }
+  },
   "EXP_BOTTLE": {
     "item_id": "EXP_BOTTLE",
     "name": "Experience Bottle",
@@ -11267,6 +12134,25 @@
       "tier": 3,
       "tier_code": "HONEYCOMB_3",
       "amount_required": 500
+    }
+  },
+  "FANCY_SWORD": {
+    "item_id": "FANCY_SWORD",
+    "name": "Fancy Sword",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "ENCHANTED_GOLD": 1,
+      "ENCHANTED_COPPER_INGOT": 1,
+      "STICK": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "GOLD_INGOT",
+      "collection_name": "Gold Ingot",
+      "tier": 3,
+      "tier_code": "GOLD_INGOT_3",
+      "amount_required": 250
     }
   },
   "FARMER_BOOTS": {
@@ -12541,11 +13427,70 @@
     },
     "requirement": null
   },
+  "FISH_AFFINITY_ARTIFACT": {
+    "item_id": "FISH_AFFINITY_ARTIFACT",
+    "name": "Fish Affinity Artifact",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 16,
+      "LEECH_SUCKER": 8,
+      "FISH_AFFINITY_RING": 1
+    },
+    "requirement": null
+  },
+  "FISH_AFFINITY_HEIRLOOM": {
+    "item_id": "FISH_AFFINITY_HEIRLOOM",
+    "name": "Fish Affinity Heirloom",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 64,
+      "GLISTENING_SCALE": 32,
+      "FISH_AFFINITY_RELIC": 1
+    },
+    "requirement": null
+  },
+  "FISH_AFFINITY_RELIC": {
+    "item_id": "FISH_AFFINITY_RELIC",
+    "name": "Fish Affinity Relic",
+    "count": 1,
+    "tier": "EPIC",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 32,
+      "ENDSTONE_ROSE": 16,
+      "FISH_AFFINITY_ARTIFACT": 1
+    },
+    "requirement": null
+  },
+  "FISH_AFFINITY_RING": {
+    "item_id": "FISH_AFFINITY_RING",
+    "name": "Fish Affinity Ring",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 8,
+      "SOGGY_SKULL": 4,
+      "FISH_AFFINITY_TALISMAN": 1
+    },
+    "requirement": null
+  },
+  "FISH_AFFINITY_TALISMAN": {
+    "item_id": "FISH_AFFINITY_TALISMAN",
+    "name": "Fish Affinity Talisman",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "ENCHANTED_RAW_FISH": 4,
+      "WALKER_SCUTE": 4
+    },
+    "requirement": null
+  },
   "FISH_BAIT": {
     "item_id": "FISH_BAIT",
     "name": "Fish Bait",
     "count": 1,
-    "tier": "COMMON",
+    "tier": "UNCOMMON",
     "materials": {
       "RAW_FISH:1": 1,
       "RAW_FISH": 2
@@ -12573,7 +13518,7 @@
       "collection_name": "Raw Cod",
       "tier": 1,
       "tier_code": "RAW_FISH_1",
-      "amount_required": 20
+      "amount_required": 25
     }
   },
   "FLAME_BREAKER_BOOTS": {
@@ -14840,89 +15785,82 @@
     },
     "requirement": null
   },
+  "GOLEMHEART": {
+    "item_id": "GOLEMHEART",
+    "name": "Reassembled Golemheart",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "GOLEMHEART_CHAMBER": 9
+    },
+    "requirement": null
+  },
   "GOLEM_ARMOR_BOOTS": {
     "item_id": "GOLEM_ARMOR_BOOTS",
-    "name": "Golem Armor Boots",
+    "name": "Golem Boots",
     "count": 1,
     "tier": "RARE",
     "materials": {
-      "ENCHANTED_IRON": 40
+      "ENCHANTED_IRON": 4
     },
     "requirement": {
       "type": "collection",
       "collection_id": "IRON_INGOT",
       "collection_name": "Iron Ingot",
-      "tier": 6,
-      "tier_code": "IRON_INGOT_6",
-      "amount_required": 5000
+      "tier": 4,
+      "tier_code": "IRON_INGOT_4",
+      "amount_required": 1000
     }
   },
   "GOLEM_ARMOR_CHESTPLATE": {
     "item_id": "GOLEM_ARMOR_CHESTPLATE",
-    "name": "Golem Armor Chestplate",
+    "name": "Golem Chestplate",
     "count": 1,
     "tier": "RARE",
     "materials": {
-      "ENCHANTED_IRON": 80
+      "ENCHANTED_IRON": 8
     },
     "requirement": {
       "type": "collection",
       "collection_id": "IRON_INGOT",
       "collection_name": "Iron Ingot",
-      "tier": 6,
-      "tier_code": "IRON_INGOT_6",
-      "amount_required": 5000
+      "tier": 4,
+      "tier_code": "IRON_INGOT_4",
+      "amount_required": 1000
     }
   },
   "GOLEM_ARMOR_HELMET": {
     "item_id": "GOLEM_ARMOR_HELMET",
-    "name": "Golem Armor Helmet",
+    "name": "Golem Helmet",
     "count": 1,
     "tier": "RARE",
     "materials": {
-      "ENCHANTED_IRON": 50
+      "ENCHANTED_IRON": 5
     },
     "requirement": {
       "type": "collection",
       "collection_id": "IRON_INGOT",
       "collection_name": "Iron Ingot",
-      "tier": 6,
-      "tier_code": "IRON_INGOT_6",
-      "amount_required": 5000
+      "tier": 4,
+      "tier_code": "IRON_INGOT_4",
+      "amount_required": 1000
     }
   },
   "GOLEM_ARMOR_LEGGINGS": {
     "item_id": "GOLEM_ARMOR_LEGGINGS",
-    "name": "Golem Armor Leggings",
+    "name": "Golem Leggings",
     "count": 1,
     "tier": "RARE",
     "materials": {
-      "ENCHANTED_IRON": 70
+      "ENCHANTED_IRON": 7
     },
     "requirement": {
       "type": "collection",
       "collection_id": "IRON_INGOT",
       "collection_name": "Iron Ingot",
-      "tier": 6,
-      "tier_code": "IRON_INGOT_6",
-      "amount_required": 5000
-    }
-  },
-  "GOLEM_HAT": {
-    "item_id": "GOLEM_HAT",
-    "name": "Golem Hat",
-    "count": 1,
-    "tier": "COMMON",
-    "materials": {
-      "IRON_BLOCK": 8
-    },
-    "requirement": {
-      "type": "collection",
-      "collection_id": "IRON_INGOT",
-      "collection_name": "Iron Ingot",
-      "tier": 2,
-      "tier_code": "IRON_INGOT_2",
-      "amount_required": 100
+      "tier": 4,
+      "tier_code": "IRON_INGOT_4",
+      "amount_required": 1000
     }
   },
   "GOLEM_SWORD": {
@@ -14938,9 +15876,9 @@
       "type": "collection",
       "collection_id": "IRON_INGOT",
       "collection_name": "Iron Ingot",
-      "tier": 8,
-      "tier_code": "IRON_INGOT_8",
-      "amount_required": 25000
+      "tier": 7,
+      "tier_code": "IRON_INGOT_7",
+      "amount_required": 10000
     }
   },
   "GRAND_EXP_BOTTLE": {
@@ -14956,9 +15894,9 @@
       "type": "collection",
       "collection_id": "INK_SACK:4",
       "collection_name": "Lapis Lazuli",
-      "tier": 5,
-      "tier_code": "INK_SACK:4_5",
-      "amount_required": 10000
+      "tier": 4,
+      "tier_code": "INK_SACK:4_4",
+      "amount_required": 5000
     }
   },
   "GRAPPLING_HOOK": {
@@ -15353,9 +16291,9 @@
       "type": "collection",
       "collection_id": "LOG_2:1",
       "collection_name": "Dark Oak Log",
-      "tier": 9,
-      "tier_code": "LOG_2:1_9",
-      "amount_required": 25000
+      "tier": 6,
+      "tier_code": "LOG_2:1_6",
+      "amount_required": 2000
     }
   },
   "GROWTH_CHESTPLATE": {
@@ -15370,9 +16308,9 @@
       "type": "collection",
       "collection_id": "LOG_2:1",
       "collection_name": "Dark Oak Log",
-      "tier": 9,
-      "tier_code": "LOG_2:1_9",
-      "amount_required": 25000
+      "tier": 6,
+      "tier_code": "LOG_2:1_6",
+      "amount_required": 2000
     }
   },
   "GROWTH_HELMET": {
@@ -15387,9 +16325,9 @@
       "type": "collection",
       "collection_id": "LOG_2:1",
       "collection_name": "Dark Oak Log",
-      "tier": 9,
-      "tier_code": "LOG_2:1_9",
-      "amount_required": 25000
+      "tier": 6,
+      "tier_code": "LOG_2:1_6",
+      "amount_required": 2000
     }
   },
   "GROWTH_LEGGINGS": {
@@ -15404,9 +16342,9 @@
       "type": "collection",
       "collection_id": "LOG_2:1",
       "collection_name": "Dark Oak Log",
-      "tier": 9,
-      "tier_code": "LOG_2:1_9",
-      "amount_required": 25000
+      "tier": 6,
+      "tier_code": "LOG_2:1_6",
+      "amount_required": 2000
     }
   },
   "GUARDIAN_CHESTPLATE": {
@@ -15468,9 +16406,9 @@
       "type": "collection",
       "collection_id": "DIAMOND",
       "collection_name": "Diamond",
-      "tier": 7,
-      "tier_code": "DIAMOND_7",
-      "amount_required": 10000
+      "tier": 5,
+      "tier_code": "DIAMOND_5",
+      "amount_required": 2500
     }
   },
   "HARDENED_DIAMOND_CHESTPLATE": {
@@ -15485,9 +16423,9 @@
       "type": "collection",
       "collection_id": "DIAMOND",
       "collection_name": "Diamond",
-      "tier": 7,
-      "tier_code": "DIAMOND_7",
-      "amount_required": 10000
+      "tier": 5,
+      "tier_code": "DIAMOND_5",
+      "amount_required": 2500
     }
   },
   "HARDENED_DIAMOND_HELMET": {
@@ -15502,9 +16440,9 @@
       "type": "collection",
       "collection_id": "DIAMOND",
       "collection_name": "Diamond",
-      "tier": 7,
-      "tier_code": "DIAMOND_7",
-      "amount_required": 10000
+      "tier": 5,
+      "tier_code": "DIAMOND_5",
+      "amount_required": 2500
     }
   },
   "HARDENED_DIAMOND_LEGGINGS": {
@@ -15519,15 +16457,15 @@
       "type": "collection",
       "collection_id": "DIAMOND",
       "collection_name": "Diamond",
-      "tier": 7,
-      "tier_code": "DIAMOND_7",
-      "amount_required": 10000
+      "tier": 5,
+      "tier_code": "DIAMOND_5",
+      "amount_required": 2500
     }
   },
   "HARD_GLASS": {
     "item_id": "HARD_GLASS",
     "name": "Hard Glass",
-    "count": 1,
+    "count": 8,
     "tier": "COMMON",
     "materials": {
       "COAL": 8,
@@ -15537,9 +16475,9 @@
       "type": "collection",
       "collection_id": "SAND",
       "collection_name": "Sand",
-      "tier": 7,
-      "tier_code": "SAND_7",
-      "amount_required": 5000
+      "tier": 4,
+      "tier_code": "SAND_4",
+      "amount_required": 1000
     }
   },
   "HARD_STONE_GENERATOR_1": {
@@ -15765,9 +16703,9 @@
       "type": "collection",
       "collection_id": "COBBLESTONE",
       "collection_name": "Cobblestone",
-      "tier": 9,
-      "tier_code": "COBBLESTONE_9",
-      "amount_required": 40000
+      "tier": 8,
+      "tier_code": "COBBLESTONE_8",
+      "amount_required": 25000
     }
   },
   "HASTE_BLOCK": {
@@ -15794,15 +16732,33 @@
     "count": 1,
     "tier": "RARE",
     "materials": {
-      "ENCHANTED_COBBLESTONE": 128
+      "ENCHANTED_COBBLESTONE": 128,
+      "HASTE_TALISMAN": 1
     },
     "requirement": {
       "type": "collection",
       "collection_id": "COBBLESTONE",
       "collection_name": "Cobblestone",
-      "tier": 7,
-      "tier_code": "COBBLESTONE_7",
-      "amount_required": 10000
+      "tier": 6,
+      "tier_code": "COBBLESTONE_6",
+      "amount_required": 5000
+    }
+  },
+  "HASTE_TALISMAN": {
+    "item_id": "HASTE_TALISMAN",
+    "name": "Haste Talisman",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_COBBLESTONE": 8
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "COBBLESTONE",
+      "collection_name": "Cobblestone",
+      "tier": 4,
+      "tier_code": "COBBLESTONE_4",
+      "amount_required": 1000
     }
   },
   "HAY_BLOCK": {
@@ -15831,16 +16787,15 @@
     "count": 1,
     "tier": "UNCOMMON",
     "materials": {
-      "ENCHANTED_WATER_LILY": 4,
+      "REVENANT_CATALYST": 2,
+      "REVENANT_VISCERA": 8,
       "HEALING_TALISMAN": 1
     },
     "requirement": {
-      "type": "collection",
-      "collection_id": "WATER_LILY",
-      "collection_name": "Lily Pad",
-      "tier": 8,
-      "tier_code": "WATER_LILY_8",
-      "amount_required": 6000
+      "type": "slayer",
+      "slayer_type": "zombie",
+      "level": 6,
+      "name": "Zombie Slayer 6"
     }
   },
   "HEALING_TALISMAN": {
@@ -15849,15 +16804,14 @@
     "count": 1,
     "tier": "COMMON",
     "materials": {
-      "WATER_LILY": 144
+      "REVENANT_VISCERA": 4,
+      "UNDEAD_CATALYST": 1
     },
     "requirement": {
-      "type": "collection",
-      "collection_id": "WATER_LILY",
-      "collection_name": "Lily Pad",
-      "tier": 3,
-      "tier_code": "WATER_LILY_3",
-      "amount_required": 100
+      "type": "slayer",
+      "slayer_type": "zombie",
+      "level": 3,
+      "name": "Zombie Slayer 3"
     }
   },
   "HEARTFIRE_DAGGER": {
@@ -16175,10 +17129,11 @@
     "item_id": "HELMET_OF_THE_PACK",
     "name": "Helmet of the Pack",
     "count": 1,
-    "tier": "EPIC",
+    "tier": "RARE",
     "materials": {
-      "GOLDEN_TOOTH": 3,
-      "ENCHANTED_MUTTON": 128
+      "WOLF_TOOTH": 128,
+      "ENCHANTED_MUTTON": 64,
+      "GROWTH_HELMET": 1
     },
     "requirement": {
       "type": "slayer",
@@ -16616,7 +17571,7 @@
     "count": 1,
     "tier": "RARE",
     "materials": {
-      "HALF_EATEN_MUSHROOM": 64,
+      "ENCHANTED_INK_SACK": 4,
       "INK_SPLAT": 8
     },
     "requirement": null
@@ -16642,7 +17597,7 @@
   "HOT_BAIT": {
     "item_id": "HOT_BAIT",
     "name": "Hot Bait",
-    "count": 1,
+    "count": 16,
     "tier": "UNCOMMON",
     "materials": {
       "BLAZE_ASHES": 1,
@@ -16723,7 +17678,7 @@
   },
   "HUNTER_RING": {
     "item_id": "HUNTER_RING",
-    "name": "Hunter Ring",
+    "name": "Ethologist Ring",
     "count": 1,
     "tier": "RARE",
     "materials": {
@@ -16740,7 +17695,7 @@
   },
   "HUNTER_TALISMAN": {
     "item_id": "HUNTER_TALISMAN",
-    "name": "Hunter Talisman",
+    "name": "Ethologist Talisman",
     "count": 1,
     "tier": "UNCOMMON",
     "materials": {
@@ -16829,9 +17784,9 @@
       "type": "collection",
       "collection_id": "COBBLESTONE",
       "collection_name": "Cobblestone",
-      "tier": 8,
-      "tier_code": "COBBLESTONE_8",
-      "amount_required": 25000
+      "tier": 7,
+      "tier_code": "COBBLESTONE_7",
+      "amount_required": 10000
     }
   },
   "ICE_BAIT": {
@@ -18559,6 +19514,78 @@
     },
     "requirement": null
   },
+  "LAPIS_ARMOR_BOOTS": {
+    "item_id": "LAPIS_ARMOR_BOOTS",
+    "name": "Lapis Boots",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_LAPIS_LAZULI": 4,
+      "MINER_OUTFIT_BOOTS": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "INK_SACK:4",
+      "collection_name": "Lapis Lazuli",
+      "tier": 3,
+      "tier_code": "INK_SACK:4_3",
+      "amount_required": 1250
+    }
+  },
+  "LAPIS_ARMOR_CHESTPLATE": {
+    "item_id": "LAPIS_ARMOR_CHESTPLATE",
+    "name": "Lapis Chestplate",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_LAPIS_LAZULI": 4,
+      "MINER_OUTFIT_CHESTPLATE": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "INK_SACK:4",
+      "collection_name": "Lapis Lazuli",
+      "tier": 3,
+      "tier_code": "INK_SACK:4_3",
+      "amount_required": 1250
+    }
+  },
+  "LAPIS_ARMOR_HELMET": {
+    "item_id": "LAPIS_ARMOR_HELMET",
+    "name": "Lapis Helmet",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_LAPIS_LAZULI": 4,
+      "MINER_OUTFIT_HELMET": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "INK_SACK:4",
+      "collection_name": "Lapis Lazuli",
+      "tier": 3,
+      "tier_code": "INK_SACK:4_3",
+      "amount_required": 1250
+    }
+  },
+  "LAPIS_ARMOR_LEGGINGS": {
+    "item_id": "LAPIS_ARMOR_LEGGINGS",
+    "name": "Lapis Leggings",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_LAPIS_LAZULI": 4,
+      "MINER_OUTFIT_LEGGINGS": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "INK_SACK:4",
+      "collection_name": "Lapis Lazuli",
+      "tier": 3,
+      "tier_code": "INK_SACK:4_3",
+      "amount_required": 1250
+    }
+  },
   "LAPIS_BLOCK": {
     "item_id": "LAPIS_BLOCK",
     "name": "Lapis Lazuli Block",
@@ -18769,20 +19796,21 @@
   },
   "LAPIS_PICKAXE": {
     "item_id": "LAPIS_PICKAXE",
-    "name": "Lapis Pickaxe",
+    "name": "Golemheart Extractor",
     "count": 1,
-    "tier": "UNCOMMON",
+    "tier": "RARE",
     "materials": {
-      "INK_SACK:4": 512,
-      "IRON_PICKAXE": 1
+      "GOLD_INGOT": 256,
+      "ROOKIE_PICKAXE": 1,
+      "STICK": 1
     },
     "requirement": {
       "type": "collection",
-      "collection_id": "INK_SACK:4",
-      "collection_name": "Lapis Lazuli",
-      "tier": 3,
-      "tier_code": "INK_SACK:4_3",
-      "amount_required": 1000
+      "collection_id": "GOLD_INGOT",
+      "collection_name": "Gold Ingot",
+      "tier": 2,
+      "tier_code": "GOLD_INGOT_2",
+      "amount_required": 100
     }
   },
   "LARGE_AGRONOMY_SACK": {
@@ -18834,9 +19862,9 @@
       "type": "collection",
       "collection_id": "RAW_FISH",
       "collection_name": "Raw Cod",
-      "tier": 7,
-      "tier_code": "RAW_FISH_7",
-      "amount_required": 2500
+      "tier": 6,
+      "tier_code": "RAW_FISH_6",
+      "amount_required": 1000
     }
   },
   "LARGE_CANDY_SACK": {
@@ -18955,11 +19983,11 @@
     },
     "requirement": {
       "type": "collection",
-      "collection_id": "RAW_FISH:3",
-      "collection_name": "Pufferfish",
-      "tier": 10,
-      "tier_code": "RAW_FISH:3_10",
-      "amount_required": 18000
+      "collection_id": "WATER_LILY",
+      "collection_name": "Lily Pad",
+      "tier": 9,
+      "tier_code": "WATER_LILY_9",
+      "amount_required": 25000
     }
   },
   "LARGE_ENCHANTED_FORAGING_SACK": {
@@ -19014,9 +20042,9 @@
       "type": "collection",
       "collection_id": "COAL",
       "collection_name": "Coal",
-      "tier": 10,
-      "tier_code": "COAL_10",
-      "amount_required": 100000
+      "tier": 9,
+      "tier_code": "COAL_9",
+      "amount_required": 50000
     }
   },
   "LARGE_EVENTS_SACK": {
@@ -19042,11 +20070,11 @@
     },
     "requirement": {
       "type": "collection",
-      "collection_id": "RAW_FISH:3",
-      "collection_name": "Pufferfish",
-      "tier": 9,
-      "tier_code": "RAW_FISH:3_9",
-      "amount_required": 9000
+      "collection_id": "WATER_LILY",
+      "collection_name": "Lily Pad",
+      "tier": 8,
+      "tier_code": "WATER_LILY_8",
+      "amount_required": 10000
     }
   },
   "LARGE_FISH_BOWL": {
@@ -19153,9 +20181,9 @@
       "type": "collection",
       "collection_id": "COAL",
       "collection_name": "Coal",
-      "tier": 9,
-      "tier_code": "COAL_9",
-      "amount_required": 50000
+      "tier": 8,
+      "tier_code": "COAL_8",
+      "amount_required": 25000
     }
   },
   "LARGE_MUTATIONS_SACK": {
@@ -19310,6 +20338,24 @@
       "FLAMING_HEART": 32
     },
     "requirement": null
+  },
+  "LAZULIAN_BRAIN": {
+    "item_id": "LAZULIAN_BRAIN",
+    "name": "Lazulian Brain",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_LAPIS_LAZULI": 160,
+      "ENCHANTED_ROTTEN_FLESH": 4
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "INK_SACK:4",
+      "collection_name": "Lapis Lazuli",
+      "tier": 6,
+      "tier_code": "INK_SACK:4_6",
+      "amount_required": 25000
+    }
   },
   "LEAFLET_BOOTS": {
     "item_id": "LEAFLET_BOOTS",
@@ -19493,8 +20539,8 @@
       "type": "collection",
       "collection_id": "WATER_LILY",
       "collection_name": "Lily Pad",
-      "tier": 9,
-      "tier_code": "WATER_LILY_9",
+      "tier": 8,
+      "tier_code": "WATER_LILY_8",
       "amount_required": 10000
     }
   },
@@ -19520,10 +20566,11 @@
     "item_id": "LEGGINGS_OF_THE_PACK",
     "name": "Leggings of the Pack",
     "count": 1,
-    "tier": "EPIC",
+    "tier": "RARE",
     "materials": {
-      "ENCHANTED_MUTTON": 192,
-      "GOLDEN_TOOTH": 1
+      "WOLF_TOOTH": 128,
+      "ENCHANTED_MUTTON": 64,
+      "GROWTH_LEGGINGS": 1
     },
     "requirement": {
       "type": "slayer",
@@ -19581,24 +20628,6 @@
     },
     "requirement": null
   },
-  "LIGHT_BAIT": {
-    "item_id": "LIGHT_BAIT",
-    "name": "Light Bait",
-    "count": 1,
-    "tier": "COMMON",
-    "materials": {
-      "PRISMARINE_CRYSTALS": 2,
-      "RAW_FISH": 1
-    },
-    "requirement": {
-      "type": "collection",
-      "collection_id": "PRISMARINE_CRYSTALS",
-      "collection_name": "Prismarine Crystals",
-      "tier": 2,
-      "tier_code": "PRISMARINE_CRYSTALS_2",
-      "amount_required": 25
-    }
-  },
   "LILY_PAD_GENERATOR_1": {
     "item_id": "LILY_PAD_GENERATOR_1",
     "name": "Lily Pad Minion I",
@@ -19608,7 +20637,14 @@
       "WATER_LILY": 64,
       "FISHING_ROD": 1
     },
-    "requirement": null
+    "requirement": {
+      "type": "collection",
+      "collection_id": "WATER_LILY",
+      "collection_name": "Lily Pad",
+      "tier": 1,
+      "tier_code": "WATER_LILY_1",
+      "amount_required": 50
+    }
   },
   "LILY_PAD_GENERATOR_10": {
     "item_id": "LILY_PAD_GENERATOR_10",
@@ -19731,6 +20767,24 @@
     },
     "requirement": null
   },
+  "LIQUID_TUNING": {
+    "item_id": "LIQUID_TUNING",
+    "name": "Liquid Tuning",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_REDSTONE_BLOCK": 128,
+      "ENCHANTED_GLASS": 48
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "REDSTONE",
+      "collection_name": "Redstone Dust",
+      "tier": 9,
+      "tier_code": "REDSTONE_9",
+      "amount_required": 250000
+    }
+  },
   "LIVELY_SEPULTURE_CHESTPLATE": {
     "item_id": "LIVELY_SEPULTURE_CHESTPLATE",
     "name": "Lively Sepulture Chestplate",
@@ -19747,6 +20801,25 @@
       "slayer_type": "vampire",
       "level": 5,
       "name": "Vampire Slayer 5"
+    }
+  },
+  "LIVING_ALLOY": {
+    "item_id": "LIVING_ALLOY",
+    "name": "Living Alloy",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_IRON": 12,
+      "ENCHANTED_GOLD": 16,
+      "ENCHANTED_COPPER_INGOT": 8
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "GOLD_INGOT",
+      "collection_name": "Gold Ingot",
+      "tier": 6,
+      "tier_code": "GOLD_INGOT_6",
+      "amount_required": 5000
     }
   },
   "LIVING_METAL_ANVIL": {
@@ -20497,16 +21570,16 @@
     "count": 1,
     "tier": "UNCOMMON",
     "materials": {
-      "EMERALD": 128,
-      "REDSTONE": 32
+      "ENCHANTED_REDSTONE_BLOCK": 4,
+      "ENCHANTED_LAPIS_LAZULI_BLOCK": 3
     },
     "requirement": {
       "type": "collection",
-      "collection_id": "EMERALD",
-      "collection_name": "Emerald",
-      "tier": 3,
-      "tier_code": "EMERALD_3",
-      "amount_required": 250
+      "collection_id": "REDSTONE",
+      "collection_name": "Redstone Dust",
+      "tier": 8,
+      "tier_code": "REDSTONE_8",
+      "amount_required": 100000
     }
   },
   "MANA_FLUX_POWER_ORB": {
@@ -20522,8 +21595,8 @@
     "requirement": {
       "type": "slayer",
       "slayer_type": "wolf",
-      "level": 6,
-      "name": "Wolf Slayer 6"
+      "level": 4,
+      "name": "Wolf Slayer 4"
     }
   },
   "MANGCORE": {
@@ -20725,7 +21798,8 @@
     "materials": {
       "GOLDEN_TOOTH": 4,
       "ENCHANTED_DIAMOND": 64,
-      "GROWTH_BOOTS": 1
+      "ENCHANTED_FIG_LOG": 64,
+      "BOOTS_OF_THE_PACK": 1
     },
     "requirement": {
       "type": "slayer",
@@ -20742,7 +21816,8 @@
     "materials": {
       "GOLDEN_TOOTH": 4,
       "ENCHANTED_GOLD": 64,
-      "GROWTH_CHESTPLATE": 1
+      "ENCHANTED_FIG_LOG": 64,
+      "CHESTPLATE_OF_THE_PACK": 1
     },
     "requirement": {
       "type": "slayer",
@@ -20759,7 +21834,8 @@
     "materials": {
       "GOLDEN_TOOTH": 4,
       "ENCHANTED_GOLD": 64,
-      "GROWTH_HELMET": 1
+      "ENCHANTED_FIG_LOG": 64,
+      "HELMET_OF_THE_PACK": 1
     },
     "requirement": {
       "type": "slayer",
@@ -20776,7 +21852,8 @@
     "materials": {
       "GOLDEN_TOOTH": 4,
       "ENCHANTED_DIAMOND": 64,
-      "GROWTH_LEGGINGS": 1
+      "ENCHANTED_FIG_LOG": 64,
+      "LEGGINGS_OF_THE_PACK": 1
     },
     "requirement": {
       "type": "slayer",
@@ -20960,11 +22037,11 @@
     },
     "requirement": {
       "type": "collection",
-      "collection_id": "RAW_FISH:3",
-      "collection_name": "Pufferfish",
-      "tier": 7,
-      "tier_code": "RAW_FISH:3_7",
-      "amount_required": 2400
+      "collection_id": "WATER_LILY",
+      "collection_name": "Lily Pad",
+      "tier": 6,
+      "tier_code": "WATER_LILY_6",
+      "amount_required": 2500
     }
   },
   "MEDIUM_FISH_BOWL": {
@@ -21071,9 +22148,9 @@
       "type": "collection",
       "collection_id": "COAL",
       "collection_name": "Coal",
-      "tier": 7,
-      "tier_code": "COAL_7",
-      "amount_required": 10000
+      "tier": 6,
+      "tier_code": "COAL_6",
+      "amount_required": 5000
     }
   },
   "MEDIUM_MUTATIONS_SACK": {
@@ -21575,9 +22652,9 @@
   },
   "MINER_OUTFIT_BOOTS": {
     "item_id": "MINER_OUTFIT_BOOTS",
-    "name": "Prospecting Boots",
+    "name": "Prospector Boots",
     "count": 1,
-    "tier": "UNCOMMON",
+    "tier": "COMMON",
     "materials": {
       "IRON_BLOCK": 4
     },
@@ -21592,9 +22669,9 @@
   },
   "MINER_OUTFIT_CHESTPLATE": {
     "item_id": "MINER_OUTFIT_CHESTPLATE",
-    "name": "Prospecting Chestplate",
+    "name": "Prospector Chestplate",
     "count": 1,
-    "tier": "UNCOMMON",
+    "tier": "COMMON",
     "materials": {
       "IRON_BLOCK": 8
     },
@@ -21609,9 +22686,9 @@
   },
   "MINER_OUTFIT_HELMET": {
     "item_id": "MINER_OUTFIT_HELMET",
-    "name": "Prospecting Helmet",
+    "name": "Prospector Helmet",
     "count": 1,
-    "tier": "UNCOMMON",
+    "tier": "COMMON",
     "materials": {
       "IRON_BLOCK": 5
     },
@@ -21626,9 +22703,9 @@
   },
   "MINER_OUTFIT_LEGGINGS": {
     "item_id": "MINER_OUTFIT_LEGGINGS",
-    "name": "Prospecting Leggings",
+    "name": "Prospector Leggings",
     "count": 1,
-    "tier": "UNCOMMON",
+    "tier": "COMMON",
     "materials": {
       "IRON_BLOCK": 7
     },
@@ -21641,9 +22718,27 @@
       "amount_required": 100
     }
   },
+  "MINE_TALISMAN": {
+    "item_id": "MINE_TALISMAN",
+    "name": "Mine Affinity Talisman",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "ENCHANTED_COAL": 4,
+      "ENCHANTED_COBBLESTONE": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "COAL",
+      "collection_name": "Coal",
+      "tier": 3,
+      "tier_code": "COAL_3",
+      "amount_required": 250
+    }
+  },
   "MINING_1_PORTAL": {
     "item_id": "MINING_1_PORTAL",
-    "name": "Portal to the Gold Mine",
+    "name": "Portal to the Golemforge",
     "count": 1,
     "tier": "COMMON",
     "materials": {
@@ -21657,26 +22752,7 @@
       "collection_name": "Gold Ingot",
       "tier": 4,
       "tier_code": "GOLD_INGOT_4",
-      "amount_required": 500
-    }
-  },
-  "MINING_1_TRAVEL_SCROLL": {
-    "item_id": "MINING_1_TRAVEL_SCROLL",
-    "name": "Travel Scroll to the Gold Mine",
-    "count": 1,
-    "tier": "RARE",
-    "materials": {
-      "ENCHANTED_IRON": 48,
-      "ENCHANTED_GOLD": 80,
-      "ENCHANTED_ENDER_PEARL": 16
-    },
-    "requirement": {
-      "type": "collection",
-      "collection_id": "COAL",
-      "collection_name": "Coal",
-      "tier": 6,
-      "tier_code": "COAL_6",
-      "amount_required": 5000
+      "amount_required": 1000
     }
   },
   "MINING_2_PORTAL": {
@@ -21737,7 +22813,7 @@
   },
   "MINNOW_BAIT": {
     "item_id": "MINNOW_BAIT",
-    "name": "Minnow Bait",
+    "name": "Basic Bait",
     "count": 1,
     "tier": "COMMON",
     "materials": {
@@ -21747,9 +22823,9 @@
       "type": "collection",
       "collection_id": "RAW_FISH",
       "collection_name": "Raw Cod",
-      "tier": 1,
-      "tier_code": "RAW_FISH_1",
-      "amount_required": 20
+      "tier": 2,
+      "tier_code": "RAW_FISH_2",
+      "amount_required": 50
     }
   },
   "MIRRORED_BOW": {
@@ -21985,6 +23061,23 @@
       "MITE_GEL": 160
     },
     "requirement": null
+  },
+  "MOIL_LOG": {
+    "item_id": "MOIL_LOG",
+    "name": "Moil Log",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "LOG:2": 192
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "LOG:2",
+      "collection_name": "Birch Log",
+      "tier": 3,
+      "tier_code": "LOG:2_3",
+      "amount_required": 250
+    }
   },
   "MOLTEN_POWDER": {
     "item_id": "MOLTEN_POWDER",
@@ -22346,7 +23439,7 @@
       "collection_name": "Sponge",
       "tier": 7,
       "tier_code": "SPONGE_7",
-      "amount_required": 1500
+      "amount_required": 2500
     }
   },
   "MUTANT_NETHER_STALK": {
@@ -23551,6 +24644,25 @@
       "amount_required": 400
     }
   },
+  "ORE_LASER": {
+    "item_id": "ORE_LASER",
+    "name": "Ore Laser",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "COBBLESTONE": 448,
+      "ENCHANTED_EMERALD": 1,
+      "ENCHANTED_REDSTONE": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "EMERALD",
+      "collection_name": "Emerald",
+      "tier": 3,
+      "tier_code": "EMERALD_3",
+      "amount_required": 250
+    }
+  },
   "ORNATE_ZOMBIE_SWORD": {
     "item_id": "ORNATE_ZOMBIE_SWORD",
     "name": "Ornate Zombie Sword",
@@ -23577,8 +24689,8 @@
     "requirement": {
       "type": "slayer",
       "slayer_type": "wolf",
-      "level": 7,
-      "name": "Wolf Slayer 7"
+      "level": 6,
+      "name": "Wolf Slayer 6"
     }
   },
   "OVERPRICED_DRINK": {
@@ -23592,6 +24704,42 @@
       "GLASS_BOTTLE": 1
     },
     "requirement": null
+  },
+  "OXIDIZED_POCKET_LIGHTNING_ROD": {
+    "item_id": "OXIDIZED_POCKET_LIGHTNING_ROD",
+    "name": "Oxidized Pocket Lightning Rod",
+    "count": 1,
+    "tier": "EPIC",
+    "materials": {
+      "ENCHANTED_COPPER_BLOCK": 64,
+      "WEATHERED_POCKET_LIGHTNING_ROD": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "COPPER_INGOT",
+      "collection_name": "Copper Ingot",
+      "tier": 9,
+      "tier_code": "COPPER_INGOT_9",
+      "amount_required": 50000
+    }
+  },
+  "OXIDIZING_SUBSTANCE": {
+    "item_id": "OXIDIZING_SUBSTANCE",
+    "name": "Oxidizing Substance",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_COPPER_INGOT": 7,
+      "WATER_BUCKET": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "COPPER_INGOT",
+      "collection_name": "Copper Ingot",
+      "tier": 5,
+      "tier_code": "COPPER_INGOT_5",
+      "amount_required": 2500
+    }
   },
   "PACKED_ICE": {
     "item_id": "PACKED_ICE",
@@ -24198,7 +25346,7 @@
       "collection_name": "Emerald",
       "tier": 6,
       "tier_code": "EMERALD_6",
-      "amount_required": 15000
+      "amount_required": 5000
     }
   },
   "PERSONAL_COMPACTOR_COMBAT_4000": {
@@ -24298,9 +25446,9 @@
       "type": "collection",
       "collection_id": "REDSTONE",
       "collection_name": "Redstone Dust",
-      "tier": 4,
-      "tier_code": "REDSTONE_4",
-      "amount_required": 1500
+      "tier": 2,
+      "tier_code": "REDSTONE_2",
+      "amount_required": 250
     }
   },
   "PERSONAL_DELETOR_4000": {
@@ -24309,17 +25457,17 @@
     "count": 1,
     "tier": "UNCOMMON",
     "materials": {
-      "ENCHANTED_IRON": 112,
-      "ENCHANTED_LAVA_BUCKET": 1,
-      "ENCHANTED_REDSTONE_BLOCK": 1
+      "ENCHANTED_COBBLESTONE": 7,
+      "LAVA_BUCKET": 1,
+      "ENCHANTED_IRON": 1
     },
     "requirement": {
       "type": "collection",
       "collection_id": "IRON_INGOT",
       "collection_name": "Iron Ingot",
-      "tier": 9,
-      "tier_code": "IRON_INGOT_9",
-      "amount_required": 50000
+      "tier": 3,
+      "tier_code": "IRON_INGOT_3",
+      "amount_required": 250
     }
   },
   "PERSONAL_DELETOR_5000": {
@@ -24328,16 +25476,16 @@
     "count": 1,
     "tier": "RARE",
     "materials": {
-      "ENCHANTED_IRON": 224,
+      "ENCHANTED_IRON": 16,
       "PERSONAL_DELETOR_4000": 1
     },
     "requirement": {
       "type": "collection",
       "collection_id": "IRON_INGOT",
       "collection_name": "Iron Ingot",
-      "tier": 10,
-      "tier_code": "IRON_INGOT_10",
-      "amount_required": 100000
+      "tier": 5,
+      "tier_code": "IRON_INGOT_5",
+      "amount_required": 2500
     }
   },
   "PERSONAL_DELETOR_6000": {
@@ -24346,16 +25494,16 @@
     "count": 1,
     "tier": "EPIC",
     "materials": {
-      "ENCHANTED_IRON": 448,
+      "ENCHANTED_IRON": 64,
       "PERSONAL_DELETOR_5000": 1
     },
     "requirement": {
       "type": "collection",
       "collection_id": "IRON_INGOT",
       "collection_name": "Iron Ingot",
-      "tier": 11,
-      "tier_code": "IRON_INGOT_11",
-      "amount_required": 200000
+      "tier": 8,
+      "tier_code": "IRON_INGOT_8",
+      "amount_required": 25000
     }
   },
   "PERSONAL_DELETOR_7000": {
@@ -24364,16 +25512,16 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "ENCHANTED_IRON_BLOCK": 7,
+      "ENCHANTED_IRON": 256,
       "PERSONAL_DELETOR_6000": 1
     },
     "requirement": {
       "type": "collection",
       "collection_id": "IRON_INGOT",
       "collection_name": "Iron Ingot",
-      "tier": 12,
-      "tier_code": "IRON_INGOT_12",
-      "amount_required": 400000
+      "tier": 9,
+      "tier_code": "IRON_INGOT_9",
+      "amount_required": 50000
     }
   },
   "PET_ITEM_EXP_SHARE": {
@@ -24386,6 +25534,24 @@
       "PET_ITEM_EXP_SHARE_DROP": 1
     },
     "requirement": null
+  },
+  "PET_ITEM_HARDENED_SCALES_UNCOMMON": {
+    "item_id": "PET_ITEM_HARDENED_SCALES_UNCOMMON",
+    "name": "Hardened Scales",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_DIAMOND": 5,
+      "ENCHANTED_IRON": 4
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "DIAMOND",
+      "collection_name": "Diamond",
+      "tier": 4,
+      "tier_code": "DIAMOND_4",
+      "amount_required": 1000
+    }
   },
   "PET_ITEM_LUCKY_CLOVER": {
     "item_id": "PET_ITEM_LUCKY_CLOVER",
@@ -24429,8 +25595,8 @@
       "type": "collection",
       "collection_id": "INK_SACK:4",
       "collection_name": "Lapis Lazuli",
-      "tier": 10,
-      "tier_code": "INK_SACK:4_10",
+      "tier": 9,
+      "tier_code": "INK_SACK:4_9",
       "amount_required": 250000
     }
   },
@@ -24465,7 +25631,7 @@
   },
   "PIGMAN_SWORD": {
     "item_id": "PIGMAN_SWORD",
-    "name": "Pigman Sword",
+    "name": "Piglin Sword",
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
@@ -24639,16 +25805,17 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "ENCHANTED_OBSIDIAN": 256,
+      "HELIXIS": 128,
       "PLASMA_NUCLEUS": 1,
-      "GOLDEN_TOOTH": 72,
-      "OVERFLUX_POWER_ORB": 1
+      "GOLDEN_TOOTH": 128,
+      "OVERFLUX_POWER_ORB": 1,
+      "OVERFLUX_CAPACITOR": 1
     },
     "requirement": {
       "type": "slayer",
       "slayer_type": "wolf",
-      "level": 8,
-      "name": "Wolf Slayer 8"
+      "level": 7,
+      "name": "Wolf Slayer 7"
     }
   },
   "PLASMA_BUCKET": {
@@ -24678,6 +25845,24 @@
       "tier": 3,
       "tier_code": "WILD_ROSE_3",
       "amount_required": 10000
+    }
+  },
+  "POCKET_LIGHTNING_ROD": {
+    "item_id": "POCKET_LIGHTNING_ROD",
+    "name": "Pocket Lightning Rod",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "ENCHANTED_COPPER_BLOCK": 1,
+      "ENCHANTED_COPPER_INGOT": 2
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "COPPER_INGOT",
+      "collection_name": "Copper Ingot",
+      "tier": 6,
+      "tier_code": "COPPER_INGOT_6",
+      "amount_required": 5000
     }
   },
   "POCKET_SIZED_IGLOO": {
@@ -24768,16 +25953,16 @@
     "tier": "COMMON",
     "materials": {
       "WATER_BUCKET": 3,
-      "SAND": 15,
-      "PRISMARINE_CRYSTALS": 60
+      "SAND": 24,
+      "INK_SACK": 48
     },
     "requirement": {
       "type": "collection",
-      "collection_id": "RAW_FISH",
-      "collection_name": "Raw Cod",
-      "tier": 4,
-      "tier_code": "RAW_FISH_4",
-      "amount_required": 250
+      "collection_id": "INK_SACK",
+      "collection_name": "Ink Sac",
+      "tier": 2,
+      "tier_code": "INK_SACK_2",
+      "amount_required": 40
     }
   },
   "POOCH_SWORD": {
@@ -24786,7 +25971,9 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "GOLDEN_TOOTH": 48,
+      "GOLDEN_TOOTH": 64,
+      "FIGSTONE": 32,
+      "GRIZZLY_BAIT": 2,
       "SHAMAN_SWORD": 1
     },
     "requirement": {
@@ -25332,7 +26519,7 @@
       "collection_name": "Prismarine Shard",
       "tier": 2,
       "tier_code": "PRISMARINE_SHARD_2",
-      "amount_required": 25
+      "amount_required": 50
     }
   },
   "PRISMARINE_BOW": {
@@ -25499,22 +26686,133 @@
       "amount_required": 25000
     }
   },
-  "PUFFERFISH_HAT": {
-    "item_id": "PUFFERFISH_HAT",
-    "name": "Pufferfish Hat",
+  "PUFFERFISH_GENERATOR_1": {
+    "item_id": "PUFFERFISH_GENERATOR_1",
+    "name": "Pufferfish Minion I",
     "count": 1,
-    "tier": "COMMON",
+    "tier": "RARE",
     "materials": {
-      "RAW_FISH:3": 8
+      "RAW_FISH:3": 64,
+      "FISHING_ROD": 1
     },
     "requirement": {
       "type": "collection",
       "collection_id": "RAW_FISH:3",
       "collection_name": "Pufferfish",
-      "tier": 3,
-      "tier_code": "RAW_FISH:3_3",
-      "amount_required": 100
+      "tier": 1,
+      "tier_code": "RAW_FISH:3_1",
+      "amount_required": 20
     }
+  },
+  "PUFFERFISH_GENERATOR_10": {
+    "item_id": "PUFFERFISH_GENERATOR_10",
+    "name": "Pufferfish Minion X",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_PUFFERFISH": 512,
+      "PUFFERFISH_GENERATOR_9": 1
+    },
+    "requirement": null
+  },
+  "PUFFERFISH_GENERATOR_11": {
+    "item_id": "PUFFERFISH_GENERATOR_11",
+    "name": "Pufferfish Minion XI",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_COOKED_PUFFERFISH": 8,
+      "PUFFERFISH_GENERATOR_10": 1
+    },
+    "requirement": null
+  },
+  "PUFFERFISH_GENERATOR_2": {
+    "item_id": "PUFFERFISH_GENERATOR_2",
+    "name": "Pufferfish Minion II",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "RAW_FISH:3": 128,
+      "PUFFERFISH_GENERATOR_1": 1
+    },
+    "requirement": null
+  },
+  "PUFFERFISH_GENERATOR_3": {
+    "item_id": "PUFFERFISH_GENERATOR_3",
+    "name": "Pufferfish Minion III",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "RAW_FISH:3": 256,
+      "PUFFERFISH_GENERATOR_2": 1
+    },
+    "requirement": null
+  },
+  "PUFFERFISH_GENERATOR_4": {
+    "item_id": "PUFFERFISH_GENERATOR_4",
+    "name": "Pufferfish Minion IV",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "RAW_FISH:3": 512,
+      "PUFFERFISH_GENERATOR_3": 1
+    },
+    "requirement": null
+  },
+  "PUFFERFISH_GENERATOR_5": {
+    "item_id": "PUFFERFISH_GENERATOR_5",
+    "name": "Pufferfish Minion V",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_PUFFERFISH": 8,
+      "PUFFERFISH_GENERATOR_4": 1
+    },
+    "requirement": null
+  },
+  "PUFFERFISH_GENERATOR_6": {
+    "item_id": "PUFFERFISH_GENERATOR_6",
+    "name": "Pufferfish Minion VI",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_PUFFERFISH": 32,
+      "PUFFERFISH_GENERATOR_5": 1
+    },
+    "requirement": null
+  },
+  "PUFFERFISH_GENERATOR_7": {
+    "item_id": "PUFFERFISH_GENERATOR_7",
+    "name": "Pufferfish Minion VII",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_PUFFERFISH": 64,
+      "PUFFERFISH_GENERATOR_6": 1
+    },
+    "requirement": null
+  },
+  "PUFFERFISH_GENERATOR_8": {
+    "item_id": "PUFFERFISH_GENERATOR_8",
+    "name": "Pufferfish Minion VIII",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_PUFFERFISH": 128,
+      "PUFFERFISH_GENERATOR_7": 1
+    },
+    "requirement": null
+  },
+  "PUFFERFISH_GENERATOR_9": {
+    "item_id": "PUFFERFISH_GENERATOR_9",
+    "name": "Pufferfish Minion IX",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_PUFFERFISH": 256,
+      "PUFFERFISH_GENERATOR_8": 1
+    },
+    "requirement": null
   },
   "PULSE_RING": {
     "item_id": "PULSE_RING",
@@ -26321,6 +27619,24 @@
       "amount_required": 250000
     }
   },
+  "RARE_HOOK": {
+    "item_id": "RARE_HOOK",
+    "name": "Rare Hook",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_WATER_LILY": 64,
+      "OLD_LEATHER_BOOT": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "WATER_LILY",
+      "collection_name": "Lily Pad",
+      "tier": 7,
+      "tier_code": "WATER_LILY_7",
+      "amount_required": 5000
+    }
+  },
   "RAZOR_SHARP_SHARK_TOOTH_NECKLACE": {
     "item_id": "RAZOR_SHARP_SHARK_TOOTH_NECKLACE",
     "name": "Shark Tooth Heirloom",
@@ -26641,6 +27957,25 @@
     },
     "requirement": null
   },
+  "REDSTONE_REPULSOR": {
+    "item_id": "REDSTONE_REPULSOR",
+    "name": "Redstone Repulsor",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_REDSTONE": 192,
+      "ENCHANTED_LAPIS_LAZULI": 192,
+      "ENCHANTED_ROTTEN_FLESH": 4
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "REDSTONE",
+      "collection_name": "Redstone Dust",
+      "tier": 6,
+      "tier_code": "REDSTONE_6",
+      "amount_required": 5000
+    }
+  },
   "REDSTONE_TORCH_ON": {
     "item_id": "REDSTONE_TORCH_ON",
     "name": "Redstone Torch",
@@ -26683,8 +28018,8 @@
     "requirement": {
       "type": "slayer",
       "slayer_type": "wolf",
-      "level": 5,
-      "name": "Wolf Slayer 5"
+      "level": 4,
+      "name": "Wolf Slayer 4"
     }
   },
   "RED_CLAW_TALISMAN": {
@@ -27584,6 +28919,24 @@
       "amount_required": 500
     }
   },
+  "ROOKIE_PICKAXE": {
+    "item_id": "ROOKIE_PICKAXE",
+    "name": "Golemheart Ripper",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "COPPER_INGOT": 4,
+      "STICK": 2
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "COPPER_INGOT",
+      "collection_name": "Copper Ingot",
+      "tier": 2,
+      "tier_code": "COPPER_INGOT_2",
+      "amount_required": 100
+    }
+  },
   "ROSEWATER_FLASK": {
     "item_id": "ROSEWATER_FLASK",
     "name": "Rosewater Flask",
@@ -27702,6 +29055,130 @@
       "tier_code": "RAW_FISH:1_6",
       "amount_required": 1000
     }
+  },
+  "SALMON_GENERATOR_1": {
+    "item_id": "SALMON_GENERATOR_1",
+    "name": "Salmon Minion I",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "RAW_FISH:1": 64,
+      "FISHING_ROD": 1
+    },
+    "requirement": {
+      "type": "other",
+      "name": "Salmon I"
+    }
+  },
+  "SALMON_GENERATOR_10": {
+    "item_id": "SALMON_GENERATOR_10",
+    "name": "Salmon Minion X",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_RAW_SALMON": 512,
+      "SALMON_GENERATOR_9": 1
+    },
+    "requirement": null
+  },
+  "SALMON_GENERATOR_11": {
+    "item_id": "SALMON_GENERATOR_11",
+    "name": "Salmon Minion XI",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_COOKED_SALMON": 8,
+      "SALMON_GENERATOR_10": 1
+    },
+    "requirement": null
+  },
+  "SALMON_GENERATOR_2": {
+    "item_id": "SALMON_GENERATOR_2",
+    "name": "Salmon Minion II",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "RAW_FISH:1": 128,
+      "SALMON_GENERATOR_1": 1
+    },
+    "requirement": null
+  },
+  "SALMON_GENERATOR_3": {
+    "item_id": "SALMON_GENERATOR_3",
+    "name": "Salmon Minion III",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "RAW_FISH:1": 256,
+      "SALMON_GENERATOR_2": 1
+    },
+    "requirement": null
+  },
+  "SALMON_GENERATOR_4": {
+    "item_id": "SALMON_GENERATOR_4",
+    "name": "Salmon Minion IV",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "RAW_FISH:1": 512,
+      "SALMON_GENERATOR_3": 1
+    },
+    "requirement": null
+  },
+  "SALMON_GENERATOR_5": {
+    "item_id": "SALMON_GENERATOR_5",
+    "name": "Salmon Minion V",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_RAW_SALMON": 8,
+      "SALMON_GENERATOR_4": 1
+    },
+    "requirement": null
+  },
+  "SALMON_GENERATOR_6": {
+    "item_id": "SALMON_GENERATOR_6",
+    "name": "Salmon Minion VI",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_RAW_SALMON": 32,
+      "SALMON_GENERATOR_5": 1
+    },
+    "requirement": null
+  },
+  "SALMON_GENERATOR_7": {
+    "item_id": "SALMON_GENERATOR_7",
+    "name": "Salmon Minion VII",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_RAW_SALMON": 64,
+      "SALMON_GENERATOR_6": 1
+    },
+    "requirement": null
+  },
+  "SALMON_GENERATOR_8": {
+    "item_id": "SALMON_GENERATOR_8",
+    "name": "Salmon Minion VIII",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_RAW_SALMON": 128,
+      "SALMON_GENERATOR_7": 1
+    },
+    "requirement": null
+  },
+  "SALMON_GENERATOR_9": {
+    "item_id": "SALMON_GENERATOR_9",
+    "name": "Salmon Minion IX",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_RAW_SALMON": 256,
+      "SALMON_GENERATOR_8": 1
+    },
+    "requirement": null
   },
   "SALMON_HAT": {
     "item_id": "SALMON_HAT",
@@ -28068,6 +29545,24 @@
     },
     "requirement": null
   },
+  "SCAVENGER_TALISMAN": {
+    "item_id": "SCAVENGER_TALISMAN",
+    "name": "Scavenger Talisman",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "ENCHANTED_GOLD": 16,
+      "GOLD_SWORD": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "GOLD_INGOT",
+      "collection_name": "Gold Ingot",
+      "tier": 5,
+      "tier_code": "GOLD_INGOT_5",
+      "amount_required": 2500
+    }
+  },
   "SCORPION_BOW": {
     "item_id": "SCORPION_BOW",
     "name": "Spider Shortbow",
@@ -28198,7 +29693,7 @@
       "collection_name": "Sponge",
       "tier": 8,
       "tier_code": "SPONGE_8",
-      "amount_required": 2000
+      "amount_required": 5000
     }
   },
   "SEA_CREATURE_RING": {
@@ -28232,9 +29727,9 @@
       "type": "collection",
       "collection_id": "SPONGE",
       "collection_name": "Sponge",
-      "tier": 3,
-      "tier_code": "SPONGE_3",
-      "amount_required": 100
+      "tier": 4,
+      "tier_code": "SPONGE_4",
+      "amount_required": 250
     }
   },
   "SEA_LANTERN": {
@@ -28262,7 +29757,7 @@
       "collection_name": "Prismarine Crystals",
       "tier": 1,
       "tier_code": "PRISMARINE_CRYSTALS_1",
-      "amount_required": 10
+      "amount_required": 25
     }
   },
   "SELF_RECURSIVE_PICKAXE": {
@@ -28296,15 +29791,15 @@
     "tier": "EPIC",
     "materials": {
       "GOLDEN_TOOTH": 2,
-      "ENCHANTED_IRON": 8,
-      "ENCHANTED_BONE": 4
+      "ENCHANTED_IRON": 64,
+      "EDIBLE_MACE": 1
     },
     "requirement": null
   },
   "SHARK_BAIT": {
     "item_id": "SHARK_BAIT",
     "name": "Shark Bait",
-    "count": 1,
+    "count": 16,
     "tier": "UNCOMMON",
     "materials": {
       "SHARK_FIN": 2
@@ -28992,6 +30487,36 @@
       "amount_required": 25000
     }
   },
+  "SLAYER_PROMOTION": {
+    "item_id": "SLAYER_PROMOTION",
+    "name": "Slayer Promotion",
+    "count": 1,
+    "tier": "EPIC",
+    "materials": {
+      "ENCHANTED_COOKED_MUTTON": 32,
+      "GOLDEN_TOOTH": 64,
+      "ENCHANTED_PAPER": 64
+    },
+    "requirement": null
+  },
+  "SLIMERALD": {
+    "item_id": "SLIMERALD",
+    "name": "Slimerald",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_EMERALD": 8,
+      "ENCHANTED_SLIME_BALL": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "EMERALD",
+      "collection_name": "Emerald",
+      "tier": 4,
+      "tier_code": "EMERALD_4",
+      "amount_required": 1000
+    }
+  },
   "SLIME_BALL": {
     "item_id": "SLIME_BALL",
     "name": "Slimeball",
@@ -29292,11 +30817,11 @@
     },
     "requirement": {
       "type": "collection",
-      "collection_id": "RAW_FISH:3",
-      "collection_name": "Pufferfish",
-      "tier": 5,
-      "tier_code": "RAW_FISH:3_5",
-      "amount_required": 400
+      "collection_id": "WATER_LILY",
+      "collection_name": "Lily Pad",
+      "tier": 2,
+      "tier_code": "WATER_LILY_2",
+      "amount_required": 100
     }
   },
   "SMALL_FISH_BOWL": {
@@ -29403,9 +30928,9 @@
       "type": "collection",
       "collection_id": "COAL",
       "collection_name": "Coal",
-      "tier": 5,
-      "tier_code": "COAL_5",
-      "amount_required": 2500
+      "tier": 4,
+      "tier_code": "COAL_4",
+      "amount_required": 1000
     }
   },
   "SMALL_MUTATIONS_SACK": {
@@ -29455,6 +30980,23 @@
       "slayer_type": "zombie",
       "level": 5,
       "name": "Zombie Slayer 5"
+    }
+  },
+  "SMELTING_TALISMAN": {
+    "item_id": "SMELTING_TALISMAN",
+    "name": "Smelting Talisman",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "COAL": 32
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "COAL",
+      "collection_name": "Coal",
+      "tier": 1,
+      "tier_code": "COAL_1",
+      "amount_required": 50
     }
   },
   "SMOLDERING_CHAMBERS_TRAVEL_SCROLL": {
@@ -29867,6 +31409,60 @@
     },
     "requirement": null
   },
+  "SPECKLED_BELT": {
+    "item_id": "SPECKLED_BELT",
+    "name": "Speckled Belt",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "EMERALD": 128,
+      "DIAMOND": 32
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "DIAMOND",
+      "collection_name": "Diamond",
+      "tier": 2,
+      "tier_code": "DIAMOND_2",
+      "amount_required": 100
+    }
+  },
+  "SPECKLED_CLOAK": {
+    "item_id": "SPECKLED_CLOAK",
+    "name": "Speckled Cloak",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "DIAMOND": 96,
+      "EMERALD": 128
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "DIAMOND",
+      "collection_name": "Diamond",
+      "tier": 2,
+      "tier_code": "DIAMOND_2",
+      "amount_required": 100
+    }
+  },
+  "SPECKLED_GAUNTLET": {
+    "item_id": "SPECKLED_GAUNTLET",
+    "name": "Speckled Gauntlet",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "EMERALD": 96,
+      "DIAMOND": 192
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "DIAMOND",
+      "collection_name": "Diamond",
+      "tier": 2,
+      "tier_code": "DIAMOND_2",
+      "amount_required": 100
+    }
+  },
   "SPECKLED_MELON": {
     "item_id": "SPECKLED_MELON",
     "name": "Glistering Melon Slice",
@@ -29877,6 +31473,24 @@
       "MELON": 1
     },
     "requirement": null
+  },
+  "SPECKLED_NECKLACE": {
+    "item_id": "SPECKLED_NECKLACE",
+    "name": "Speckled Necklace",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "EMERALD": 64,
+      "DIAMOND": 96
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "DIAMOND",
+      "collection_name": "Diamond",
+      "tier": 2,
+      "tier_code": "DIAMOND_2",
+      "amount_required": 100
+    }
   },
   "SPEEDSTER_BOOTS": {
     "item_id": "SPEEDSTER_BOOTS",
@@ -30286,11 +31900,17 @@
     "count": 1,
     "tier": "EPIC",
     "materials": {
-      "ENCHANTED_INK_SACK": 128,
-      "SPIKED_BAIT": 128,
-      "BAIT_RING": 1
+      "ENCHANTED_COOKED_PUFFERFISH": 4,
+      "SPIKED_RING": 1
     },
-    "requirement": null
+    "requirement": {
+      "type": "collection",
+      "collection_id": "RAW_FISH:3",
+      "collection_name": "Pufferfish",
+      "tier": 9,
+      "tier_code": "RAW_FISH:3_9",
+      "amount_required": 9000
+    }
   },
   "SPIKED_BAIT": {
     "item_id": "SPIKED_BAIT",
@@ -30305,9 +31925,62 @@
       "type": "collection",
       "collection_id": "RAW_FISH:3",
       "collection_name": "Pufferfish",
-      "tier": 1,
-      "tier_code": "RAW_FISH:3_1",
-      "amount_required": 20
+      "tier": 2,
+      "tier_code": "RAW_FISH:3_2",
+      "amount_required": 50
+    }
+  },
+  "ENCHANTMENT_SPIKED_HOOK_6": {
+    "item_id": "ENCHANTMENT_SPIKED_HOOK_6",
+    "name": "Spiked Hook VI",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_PAPER": 3,
+      "ENCHANTED_PUFFERFISH": 16
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "RAW_FISH:3",
+      "collection_name": "Pufferfish",
+      "tier": 5,
+      "tier_code": "RAW_FISH:3_5",
+      "amount_required": 400
+    }
+  },
+  "SPIKED_RING": {
+    "item_id": "SPIKED_RING",
+    "name": "Spiked Ring",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_PUFFERFISH": 32,
+      "SPIKED_TALISMAN": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "RAW_FISH:3",
+      "collection_name": "Pufferfish",
+      "tier": 6,
+      "tier_code": "RAW_FISH:3_6",
+      "amount_required": 800
+    }
+  },
+  "SPIKED_TALISMAN": {
+    "item_id": "SPIKED_TALISMAN",
+    "name": "Spiked Talisman",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_PUFFERFISH": 8
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "RAW_FISH:3",
+      "collection_name": "Pufferfish",
+      "tier": 4,
+      "tier_code": "RAW_FISH:3_4",
+      "amount_required": 150
     }
   },
   "SPONGE_BELT": {
@@ -30316,8 +31989,7 @@
     "count": 1,
     "tier": "RARE",
     "materials": {
-      "SPONGE": 64,
-      "ENCHANTED_SPONGE": 6
+      "ENCHANTED_SPONGE": 5
     },
     "requirement": {
       "type": "collection",
@@ -30342,7 +32014,7 @@
       "collection_name": "Sponge",
       "tier": 9,
       "tier_code": "SPONGE_9",
-      "amount_required": 4000
+      "amount_required": 10000
     }
   },
   "SPONGE_CHESTPLATE": {
@@ -30359,8 +32031,136 @@
       "collection_name": "Sponge",
       "tier": 9,
       "tier_code": "SPONGE_9",
-      "amount_required": 4000
+      "amount_required": 10000
     }
+  },
+  "SPONGE_GENERATOR_1": {
+    "item_id": "SPONGE_GENERATOR_1",
+    "name": "Sponge Minion I",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "SPONGE": 64,
+      "FISHING_ROD": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "SPONGE",
+      "collection_name": "Sponge",
+      "tier": 1,
+      "tier_code": "SPONGE_1",
+      "amount_required": 25
+    }
+  },
+  "SPONGE_GENERATOR_10": {
+    "item_id": "SPONGE_GENERATOR_10",
+    "name": "Sponge Minion X",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_SPONGE": 512,
+      "SPONGE_GENERATOR_9": 1
+    },
+    "requirement": null
+  },
+  "SPONGE_GENERATOR_11": {
+    "item_id": "SPONGE_GENERATOR_11",
+    "name": "Sponge Minion XI",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_WET_SPONGE": 8,
+      "SPONGE_GENERATOR_10": 1
+    },
+    "requirement": null
+  },
+  "SPONGE_GENERATOR_2": {
+    "item_id": "SPONGE_GENERATOR_2",
+    "name": "Sponge Minion II",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "SPONGE": 128,
+      "SPONGE_GENERATOR_1": 1
+    },
+    "requirement": null
+  },
+  "SPONGE_GENERATOR_3": {
+    "item_id": "SPONGE_GENERATOR_3",
+    "name": "Sponge Minion III",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "SPONGE": 256,
+      "SPONGE_GENERATOR_2": 1
+    },
+    "requirement": null
+  },
+  "SPONGE_GENERATOR_4": {
+    "item_id": "SPONGE_GENERATOR_4",
+    "name": "Sponge Minion IV",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "SPONGE": 512,
+      "SPONGE_GENERATOR_3": 1
+    },
+    "requirement": null
+  },
+  "SPONGE_GENERATOR_5": {
+    "item_id": "SPONGE_GENERATOR_5",
+    "name": "Sponge Minion V",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_SPONGE": 8,
+      "SPONGE_GENERATOR_4": 1
+    },
+    "requirement": null
+  },
+  "SPONGE_GENERATOR_6": {
+    "item_id": "SPONGE_GENERATOR_6",
+    "name": "Sponge Minion VI",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_SPONGE": 32,
+      "SPONGE_GENERATOR_5": 1
+    },
+    "requirement": null
+  },
+  "SPONGE_GENERATOR_7": {
+    "item_id": "SPONGE_GENERATOR_7",
+    "name": "Sponge Minion VII",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_SPONGE": 64,
+      "SPONGE_GENERATOR_6": 1
+    },
+    "requirement": null
+  },
+  "SPONGE_GENERATOR_8": {
+    "item_id": "SPONGE_GENERATOR_8",
+    "name": "Sponge Minion VIII",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_SPONGE": 128,
+      "SPONGE_GENERATOR_7": 1
+    },
+    "requirement": null
+  },
+  "SPONGE_GENERATOR_9": {
+    "item_id": "SPONGE_GENERATOR_9",
+    "name": "Sponge Minion IX",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_SPONGE": 256,
+      "SPONGE_GENERATOR_8": 1
+    },
+    "requirement": null
   },
   "SPONGE_HELMET": {
     "item_id": "SPONGE_HELMET",
@@ -30376,7 +32176,7 @@
       "collection_name": "Sponge",
       "tier": 9,
       "tier_code": "SPONGE_9",
-      "amount_required": 4000
+      "amount_required": 10000
     }
   },
   "SPONGE_LEGGINGS": {
@@ -30393,7 +32193,7 @@
       "collection_name": "Sponge",
       "tier": 9,
       "tier_code": "SPONGE_9",
-      "amount_required": 4000
+      "amount_required": 10000
     }
   },
   "SPONGE_SINKER": {
@@ -30427,9 +32227,9 @@
       "type": "collection",
       "collection_id": "PUMPKIN",
       "collection_name": "Pumpkin",
-      "tier": 4,
-      "tier_code": "PUMPKIN_4",
-      "amount_required": 1000
+      "tier": 3,
+      "tier_code": "PUMPKIN_3",
+      "amount_required": 250
     }
   },
   "SPOOKY_WATER_ORB": {
@@ -30701,6 +32501,134 @@
     },
     "requirement": null
   },
+  "SQUID_GENERATOR_1": {
+    "item_id": "SQUID_GENERATOR_1",
+    "name": "Squid Minion I",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "INK_SACK": 64,
+      "FISHING_ROD": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "INK_SACK",
+      "collection_name": "Ink Sac",
+      "tier": 1,
+      "tier_code": "INK_SACK_1",
+      "amount_required": 20
+    }
+  },
+  "SQUID_GENERATOR_10": {
+    "item_id": "SQUID_GENERATOR_10",
+    "name": "Squid Minion X",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_INK_SACK": 512,
+      "SQUID_GENERATOR_9": 1
+    },
+    "requirement": null
+  },
+  "SQUID_GENERATOR_11": {
+    "item_id": "SQUID_GENERATOR_11",
+    "name": "Squid Minion XI",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_INK_PUDDLE": 8,
+      "SQUID_GENERATOR_10": 1
+    },
+    "requirement": null
+  },
+  "SQUID_GENERATOR_2": {
+    "item_id": "SQUID_GENERATOR_2",
+    "name": "Squid Minion II",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "INK_SACK": 128,
+      "SQUID_GENERATOR_1": 1
+    },
+    "requirement": null
+  },
+  "SQUID_GENERATOR_3": {
+    "item_id": "SQUID_GENERATOR_3",
+    "name": "Squid Minion III",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "INK_SACK": 256,
+      "SQUID_GENERATOR_2": 1
+    },
+    "requirement": null
+  },
+  "SQUID_GENERATOR_4": {
+    "item_id": "SQUID_GENERATOR_4",
+    "name": "Squid Minion IV",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "INK_SACK": 512,
+      "SQUID_GENERATOR_3": 1
+    },
+    "requirement": null
+  },
+  "SQUID_GENERATOR_5": {
+    "item_id": "SQUID_GENERATOR_5",
+    "name": "Squid Minion V",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_INK_SACK": 8,
+      "SQUID_GENERATOR_4": 1
+    },
+    "requirement": null
+  },
+  "SQUID_GENERATOR_6": {
+    "item_id": "SQUID_GENERATOR_6",
+    "name": "Squid Minion VI",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_INK_SACK": 32,
+      "SQUID_GENERATOR_5": 1
+    },
+    "requirement": null
+  },
+  "SQUID_GENERATOR_7": {
+    "item_id": "SQUID_GENERATOR_7",
+    "name": "Squid Minion VII",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_INK_SACK": 64,
+      "SQUID_GENERATOR_6": 1
+    },
+    "requirement": null
+  },
+  "SQUID_GENERATOR_8": {
+    "item_id": "SQUID_GENERATOR_8",
+    "name": "Squid Minion VIII",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_INK_SACK": 128,
+      "SQUID_GENERATOR_7": 1
+    },
+    "requirement": null
+  },
+  "SQUID_GENERATOR_9": {
+    "item_id": "SQUID_GENERATOR_9",
+    "name": "Squid Minion IX",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_INK_SACK": 256,
+      "SQUID_GENERATOR_8": 1
+    },
+    "requirement": null
+  },
   "SQUID_HAT": {
     "item_id": "SQUID_HAT",
     "name": "Squid Hat",
@@ -30713,9 +32641,9 @@
       "type": "collection",
       "collection_id": "INK_SACK",
       "collection_name": "Ink Sac",
-      "tier": 1,
-      "tier_code": "INK_SACK_1",
-      "amount_required": 20
+      "tier": 2,
+      "tier_code": "INK_SACK_2",
+      "amount_required": 40
     }
   },
   "STAINED_CLAY": {
@@ -31285,6 +33213,44 @@
     },
     "requirement": null
   },
+  "STARRED_ANNIHILATION_CLOAK": {
+    "item_id": "STARRED_ANNIHILATION_CLOAK",
+    "name": " Annihilation Cloak",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "ENCHANTED_SULPHUR_CUBE": 8,
+      "ANNIHILATION_CLOAK": 1,
+      "INFERNO_FRAGMENT": 16,
+      "INFERNO_VERTEX": 4,
+      "MOLTEN_POWDER": 64
+    },
+    "requirement": null
+  },
+  "STARRED_ATOMSPLIT_KATANA": {
+    "item_id": "STARRED_ATOMSPLIT_KATANA",
+    "name": " Atomsplit Katana",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "VOIDGLOOM_FRAGMENT": 16,
+      "NULL_OVOID": 64,
+      "ATOMSPLIT_KATANA": 1
+    },
+    "requirement": null
+  },
+  "STARRED_AXE_OF_THE_SHREDDED": {
+    "item_id": "STARRED_AXE_OF_THE_SHREDDED",
+    "name": " Halberd of the Shredded",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "REVENANT_FRAGMENT": 16,
+      "REVENANT_VISCERA": 128,
+      "AXE_OF_THE_SHREDDED": 1
+    },
+    "requirement": null
+  },
   "STARRED_BAT_WAND": {
     "item_id": "STARRED_BAT_WAND",
     "name": " Spirit Sceptre",
@@ -31362,6 +33328,54 @@
     },
     "requirement": null
   },
+  "STARRED_FINAL_DESTINATION_BOOTS": {
+    "item_id": "STARRED_FINAL_DESTINATION_BOOTS",
+    "name": " Final Destination Boots",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "VOIDGLOOM_FRAGMENT": 12,
+      "NULL_OVOID": 2,
+      "FINAL_DESTINATION_BOOTS": 1
+    },
+    "requirement": null
+  },
+  "STARRED_FINAL_DESTINATION_CHESTPLATE": {
+    "item_id": "STARRED_FINAL_DESTINATION_CHESTPLATE",
+    "name": " Final Destination Chestplate",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "VOIDGLOOM_FRAGMENT": 12,
+      "NULL_OVOID": 2,
+      "FINAL_DESTINATION_CHESTPLATE": 1
+    },
+    "requirement": null
+  },
+  "STARRED_FINAL_DESTINATION_HELMET": {
+    "item_id": "STARRED_FINAL_DESTINATION_HELMET",
+    "name": " Final Destination Helmet",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "VOIDGLOOM_FRAGMENT": 12,
+      "NULL_OVOID": 2,
+      "FINAL_DESTINATION_HELMET": 1
+    },
+    "requirement": null
+  },
+  "STARRED_FINAL_DESTINATION_LEGGINGS": {
+    "item_id": "STARRED_FINAL_DESTINATION_LEGGINGS",
+    "name": " Final Destination Leggings",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "VOIDGLOOM_FRAGMENT": 12,
+      "NULL_OVOID": 2,
+      "FINAL_DESTINATION_LEGGINGS": 1
+    },
+    "requirement": null
+  },
   "STARRED_GLACIAL_SCYTHE": {
     "item_id": "STARRED_GLACIAL_SCYTHE",
     "name": " Glacial Scythe",
@@ -31370,6 +33384,32 @@
     "materials": {
       "WINTER_FRAGMENT": 8,
       "GLACIAL_SCYTHE": 1
+    },
+    "requirement": null
+  },
+  "STARRED_HEARTFIRE_DAGGER": {
+    "item_id": "STARRED_HEARTFIRE_DAGGER",
+    "name": " Pyrochaos Dagger",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "MOLTEN_POWDER": 32,
+      "INFERNO_VERTEX": 8,
+      "INFERNO_FRAGMENT": 16,
+      "HEARTFIRE_DAGGER": 1
+    },
+    "requirement": null
+  },
+  "STARRED_HEARTMAW_DAGGER": {
+    "item_id": "STARRED_HEARTMAW_DAGGER",
+    "name": " Deathripper Dagger",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "MOLTEN_POWDER": 32,
+      "INFERNO_VERTEX": 8,
+      "INFERNO_FRAGMENT": 16,
+      "HEARTMAW_DAGGER": 1
     },
     "requirement": null
   },
@@ -31425,6 +33465,126 @@
     "materials": {
       "GOLDEN_FRAGMENT": 8,
       "MIDAS_SWORD": 1
+    },
+    "requirement": null
+  },
+  "STARRED_MOSQUITO_BOW": {
+    "item_id": "STARRED_MOSQUITO_BOW",
+    "name": " Mosquito Shortbow",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "TARANTULA_FRAGMENT": 18,
+      "TARANTULA_SILK": 64,
+      "MOSQUITO_BOW": 1
+    },
+    "requirement": null
+  },
+  "STARRED_POOCH_SWORD": {
+    "item_id": "STARRED_POOCH_SWORD",
+    "name": " Pooch Sword",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "SVEN_FRAGMENT": 16,
+      "GOLDEN_TOOTH": 24,
+      "POOCH_SWORD": 1
+    },
+    "requirement": null
+  },
+  "STARRED_PRIMORDIAL_BOOTS": {
+    "item_id": "STARRED_PRIMORDIAL_BOOTS",
+    "name": " Primordial Boots",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "TARANTULA_FRAGMENT": 12,
+      "TARANTULA_SILK": 32,
+      "PRIMORDIAL_BOOTS": 1
+    },
+    "requirement": null
+  },
+  "STARRED_PRIMORDIAL_CHESTPLATE": {
+    "item_id": "STARRED_PRIMORDIAL_CHESTPLATE",
+    "name": " Primordial Chestplate",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "TARANTULA_FRAGMENT": 12,
+      "TARANTULA_SILK": 32,
+      "PRIMORDIAL_CHESTPLATE": 1
+    },
+    "requirement": null
+  },
+  "STARRED_PRIMORDIAL_HELMET": {
+    "item_id": "STARRED_PRIMORDIAL_HELMET",
+    "name": " Primordial Helmet",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "TARANTULA_FRAGMENT": 12,
+      "TARANTULA_SILK": 32,
+      "PRIMORDIAL_HELMET": 1
+    },
+    "requirement": null
+  },
+  "STARRED_PRIMORDIAL_LEGGINGS": {
+    "item_id": "STARRED_PRIMORDIAL_LEGGINGS",
+    "name": " Primordial Leggings",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "TARANTULA_FRAGMENT": 12,
+      "TARANTULA_SILK": 32,
+      "PRIMORDIAL_LEGGINGS": 1
+    },
+    "requirement": null
+  },
+  "STARRED_REAPER_BOOTS": {
+    "item_id": "STARRED_REAPER_BOOTS",
+    "name": " Reaper Boots",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "REVENANT_FRAGMENT": 12,
+      "REVENANT_VISCERA": 64,
+      "REAPER_BOOTS": 1
+    },
+    "requirement": null
+  },
+  "STARRED_REAPER_CHESTPLATE": {
+    "item_id": "STARRED_REAPER_CHESTPLATE",
+    "name": " Reaper Chestplate",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "REVENANT_FRAGMENT": 12,
+      "REVENANT_VISCERA": 64,
+      "REAPER_CHESTPLATE": 1
+    },
+    "requirement": null
+  },
+  "STARRED_REAPER_LEGGINGS": {
+    "item_id": "STARRED_REAPER_LEGGINGS",
+    "name": " Reaper Leggings",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "REVENANT_FRAGMENT": 12,
+      "REVENANT_VISCERA": 64,
+      "REAPER_LEGGINGS": 1
+    },
+    "requirement": null
+  },
+  "STARRED_REAPER_MASK": {
+    "item_id": "STARRED_REAPER_MASK",
+    "name": " Reaper Mask",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "REVENANT_FRAGMENT": 12,
+      "REVENANT_VISCERA": 64,
+      "REAPER_MASK": 1
     },
     "requirement": null
   },
@@ -31518,6 +33678,18 @@
     },
     "requirement": null
   },
+  "STARRED_STING": {
+    "item_id": "STARRED_STING",
+    "name": " Sting",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "TARANTULA_SILK": 128,
+      "TARANTULA_FRAGMENT": 16,
+      "STING": 1
+    },
+    "requirement": null
+  },
   "STARRED_STONE_BLADE": {
     "item_id": "STARRED_STONE_BLADE",
     "name": " Adaptive Blade",
@@ -31526,6 +33698,30 @@
     "materials": {
       "SCARF_FRAGMENT": 8,
       "STONE_BLADE": 1
+    },
+    "requirement": null
+  },
+  "STARRED_TERMINATOR": {
+    "item_id": "STARRED_TERMINATOR",
+    "name": " Terminator",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "VOIDGLOOM_FRAGMENT": 18,
+      "NULL_OVOID": 96,
+      "TERMINATOR": 1
+    },
+    "requirement": null
+  },
+  "STARRED_THE_PRIMORDIAL": {
+    "item_id": "STARRED_THE_PRIMORDIAL",
+    "name": " The Primordial",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "TARANTULA_FRAGMENT": 20,
+      "TARANTULA_SILK": 64,
+      "THE_PRIMORDIAL": 1
     },
     "requirement": null
   },
@@ -31540,6 +33736,18 @@
     },
     "requirement": null
   },
+  "STARRED_VENGEFUL_MONARCH_GLOVES": {
+    "item_id": "STARRED_VENGEFUL_MONARCH_GLOVES",
+    "name": " Vengeful Monarch Necklace",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "ENCHANTED_GOLD_BLOCK": 64,
+      "SVEN_FRAGMENT": 24,
+      "VENGEFUL_MONARCH_GLOVES": 1
+    },
+    "requirement": null
+  },
   "STARRED_VENOMS_TOUCH": {
     "item_id": "STARRED_VENOMS_TOUCH",
     "name": " Venom's Touch",
@@ -31550,6 +33758,66 @@
       "SOUL_STRING": 192,
       "DARK_QUEENS_SOUL_DROP": 2,
       "VENOMS_TOUCH": 1
+    },
+    "requirement": null
+  },
+  "STARRED_WARDEN_HELMET": {
+    "item_id": "STARRED_WARDEN_HELMET",
+    "name": " Warden Helmet",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "REVENANT_FRAGMENT": 20,
+      "WARDEN_HELMET": 1,
+      "ENCHANTED_IRON_BLOCK": 64
+    },
+    "requirement": null
+  },
+  "STARRED_WOLFHOUND_BOOTS": {
+    "item_id": "STARRED_WOLFHOUND_BOOTS",
+    "name": " Wolfhound Boots",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "SVEN_FRAGMENT": 12,
+      "FIGSTONE": 8,
+      "WOLFHOUND_BOOTS": 1
+    },
+    "requirement": null
+  },
+  "STARRED_WOLFHOUND_CHESTPLATE": {
+    "item_id": "STARRED_WOLFHOUND_CHESTPLATE",
+    "name": " Wolfhound Chestplate",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "SVEN_FRAGMENT": 12,
+      "FIGSTONE": 8,
+      "WOLFHOUND_CHESTPLATE": 1
+    },
+    "requirement": null
+  },
+  "STARRED_WOLFHOUND_HELMET": {
+    "item_id": "STARRED_WOLFHOUND_HELMET",
+    "name": " Wolfhound Helmet",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "SVEN_FRAGMENT": 12,
+      "FIGSTONE": 8,
+      "WOLFHOUND_HELMET": 1
+    },
+    "requirement": null
+  },
+  "STARRED_WOLFHOUND_LEGGINGS": {
+    "item_id": "STARRED_WOLFHOUND_LEGGINGS",
+    "name": " Wolfhound Leggings",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "SVEN_FRAGMENT": 12,
+      "FIGSTONE": 8,
+      "WOLFHOUND_LEGGINGS": 1
     },
     "requirement": null
   },
@@ -32058,10 +34326,11 @@
   "SULPHURIC_COAL": {
     "item_id": "SULPHURIC_COAL",
     "name": "Sulphuric Coal",
-    "count": 4,
+    "count": 12,
     "tier": "RARE",
     "materials": {
-      "ENCHANTED_COAL": 16,
+      "CHILI_PEPPER": 4,
+      "ENCHANTED_COAL": 12,
       "ENCHANTED_SULPHUR": 1
     },
     "requirement": {
@@ -32476,9 +34745,9 @@
       "type": "collection",
       "collection_id": "COBBLESTONE",
       "collection_name": "Cobblestone",
-      "tier": 10,
-      "tier_code": "COBBLESTONE_10",
-      "amount_required": 70000
+      "tier": 9,
+      "tier_code": "COBBLESTONE_9",
+      "amount_required": 50000
     }
   },
   "SUPER_EGG": {
@@ -32553,6 +34822,148 @@
       "tier_code": "MYCEL_2",
       "amount_required": 500
     }
+  },
+  "SVEN_GENERATOR_1": {
+    "item_id": "SVEN_GENERATOR_1",
+    "name": "Sven Minion I",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "WOLF_TOOTH": 80,
+      "ENCHANTED_LEATHER": 1
+    },
+    "requirement": null
+  },
+  "SVEN_GENERATOR_10": {
+    "item_id": "SVEN_GENERATOR_10",
+    "name": "Sven Minion X",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "GOLDEN_TOOTH": 224,
+      "SVEN_GENERATOR_9": 1,
+      "GOLD_GENERATOR_9": 1
+    },
+    "requirement": null
+  },
+  "SVEN_GENERATOR_11": {
+    "item_id": "SVEN_GENERATOR_11",
+    "name": "Sven Minion XI",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "GOLDEN_TOOTH": 448,
+      "SVEN_GENERATOR_10": 1,
+      "SHEEP_GENERATOR_10": 1
+    },
+    "requirement": null
+  },
+  "SVEN_GENERATOR_12": {
+    "item_id": "SVEN_GENERATOR_12",
+    "name": "Sven Minion XII",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "SVEN_GENERATOR_11": 1,
+      "GENERATOR_UPGRADE_STONE_SVEN_12": 1
+    },
+    "requirement": null
+  },
+  "SVEN_GENERATOR_2": {
+    "item_id": "SVEN_GENERATOR_2",
+    "name": "Sven Minion II",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "WOLF_TOOTH": 140,
+      "SVEN_GENERATOR_1": 1,
+      "GOLD_GENERATOR_1": 1
+    },
+    "requirement": null
+  },
+  "SVEN_GENERATOR_3": {
+    "item_id": "SVEN_GENERATOR_3",
+    "name": "Sven Minion III",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "WOLF_TOOTH": 280,
+      "SVEN_GENERATOR_2": 1,
+      "SHEEP_GENERATOR_2": 1
+    },
+    "requirement": null
+  },
+  "SVEN_GENERATOR_4": {
+    "item_id": "SVEN_GENERATOR_4",
+    "name": "Sven Minion IV",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "WOLF_TOOTH": 448,
+      "SVEN_GENERATOR_3": 1,
+      "GOLD_GENERATOR_3": 1
+    },
+    "requirement": null
+  },
+  "SVEN_GENERATOR_5": {
+    "item_id": "SVEN_GENERATOR_5",
+    "name": "Sven Minion V",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "GOLDEN_TOOTH": 7,
+      "SVEN_GENERATOR_4": 1,
+      "SHEEP_GENERATOR_4": 1
+    },
+    "requirement": null
+  },
+  "SVEN_GENERATOR_6": {
+    "item_id": "SVEN_GENERATOR_6",
+    "name": "Sven Minion VI",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "GOLDEN_TOOTH": 14,
+      "SVEN_GENERATOR_5": 1,
+      "GOLD_GENERATOR_5": 1
+    },
+    "requirement": null
+  },
+  "SVEN_GENERATOR_7": {
+    "item_id": "SVEN_GENERATOR_7",
+    "name": "Sven Minion VII",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "GOLDEN_TOOTH": 28,
+      "SVEN_GENERATOR_6": 1,
+      "SHEEP_GENERATOR_6": 1
+    },
+    "requirement": null
+  },
+  "SVEN_GENERATOR_8": {
+    "item_id": "SVEN_GENERATOR_8",
+    "name": "Sven Minion VIII",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "GOLDEN_TOOTH": 56,
+      "SVEN_GENERATOR_7": 1,
+      "GOLD_GENERATOR_7": 1
+    },
+    "requirement": null
+  },
+  "SVEN_GENERATOR_9": {
+    "item_id": "SVEN_GENERATOR_9",
+    "name": "Sven Minion IX",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "GOLDEN_TOOTH": 112,
+      "SVEN_GENERATOR_8": 1,
+      "SHEEP_GENERATOR_8": 1
+    },
+    "requirement": null
   },
   "SWORD_OF_REVELATIONS": {
     "item_id": "SWORD_OF_REVELATIONS",
@@ -33406,7 +35817,7 @@
       "collection_name": "Lapis Lazuli",
       "tier": 8,
       "tier_code": "INK_SACK:4_8",
-      "amount_required": 100000
+      "amount_required": 125000
     }
   },
   "TITAN_LINE": {
@@ -33529,6 +35940,24 @@
       "collection_name": "Sulphur",
       "tier": 4,
       "tier_code": "SULPHUR_ORE_4",
+      "amount_required": 5000
+    }
+  },
+  "TRADE_TOKEN": {
+    "item_id": "TRADE_TOKEN",
+    "name": "Trade Token",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_EMERALD": 32,
+      "ENCHANTED_GOLD": 4
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "EMERALD",
+      "collection_name": "Emerald",
+      "tier": 6,
+      "tier_code": "EMERALD_6",
       "amount_required": 5000
     }
   },
@@ -33656,6 +36085,134 @@
       "tier_code": "LOTUS_9",
       "amount_required": 50000
     }
+  },
+  "TROPICAL_FISH_GENERATOR_1": {
+    "item_id": "TROPICAL_FISH_GENERATOR_1",
+    "name": "Tropical Fish Minion I",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "RAW_FISH:2": 64,
+      "FISHING_ROD": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "RAW_FISH:2",
+      "collection_name": "Tropical Fish",
+      "tier": 1,
+      "tier_code": "RAW_FISH:2_1",
+      "amount_required": 10
+    }
+  },
+  "TROPICAL_FISH_GENERATOR_10": {
+    "item_id": "TROPICAL_FISH_GENERATOR_10",
+    "name": "Tropical Fish Minion X",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_CLOWNFISH": 512,
+      "TROPICAL_FISH_GENERATOR_9": 1
+    },
+    "requirement": null
+  },
+  "TROPICAL_FISH_GENERATOR_11": {
+    "item_id": "TROPICAL_FISH_GENERATOR_11",
+    "name": "Tropical Fish Minion XI",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_COOKED_TROPICAL_FISH": 8,
+      "TROPICAL_FISH_GENERATOR_10": 1
+    },
+    "requirement": null
+  },
+  "TROPICAL_FISH_GENERATOR_2": {
+    "item_id": "TROPICAL_FISH_GENERATOR_2",
+    "name": "Tropical Fish Minion II",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "RAW_FISH:2": 128,
+      "TROPICAL_FISH_GENERATOR_1": 1
+    },
+    "requirement": null
+  },
+  "TROPICAL_FISH_GENERATOR_3": {
+    "item_id": "TROPICAL_FISH_GENERATOR_3",
+    "name": "Tropical Fish Minion III",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "RAW_FISH:2": 256,
+      "TROPICAL_FISH_GENERATOR_2": 1
+    },
+    "requirement": null
+  },
+  "TROPICAL_FISH_GENERATOR_4": {
+    "item_id": "TROPICAL_FISH_GENERATOR_4",
+    "name": "Tropical Fish Minion IV",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "RAW_FISH:2": 512,
+      "TROPICAL_FISH_GENERATOR_3": 1
+    },
+    "requirement": null
+  },
+  "TROPICAL_FISH_GENERATOR_5": {
+    "item_id": "TROPICAL_FISH_GENERATOR_5",
+    "name": "Tropical Fish Minion V",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_CLOWNFISH": 8,
+      "TROPICAL_FISH_GENERATOR_4": 1
+    },
+    "requirement": null
+  },
+  "TROPICAL_FISH_GENERATOR_6": {
+    "item_id": "TROPICAL_FISH_GENERATOR_6",
+    "name": "Tropical Fish Minion VI",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_CLOWNFISH": 32,
+      "TROPICAL_FISH_GENERATOR_5": 1
+    },
+    "requirement": null
+  },
+  "TROPICAL_FISH_GENERATOR_7": {
+    "item_id": "TROPICAL_FISH_GENERATOR_7",
+    "name": "Tropical Fish Minion VII",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_CLOWNFISH": 64,
+      "TROPICAL_FISH_GENERATOR_6": 1
+    },
+    "requirement": null
+  },
+  "TROPICAL_FISH_GENERATOR_8": {
+    "item_id": "TROPICAL_FISH_GENERATOR_8",
+    "name": "Tropical Fish Minion VIII",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_CLOWNFISH": 128,
+      "TROPICAL_FISH_GENERATOR_7": 1
+    },
+    "requirement": null
+  },
+  "TROPICAL_FISH_GENERATOR_9": {
+    "item_id": "TROPICAL_FISH_GENERATOR_9",
+    "name": "Tropical Fish Minion IX",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_CLOWNFISH": 256,
+      "TROPICAL_FISH_GENERATOR_8": 1
+    },
+    "requirement": null
   },
   "TRUNK_POLISH": {
     "item_id": "TRUNK_POLISH",
@@ -33816,6 +36373,24 @@
       "CANE_KNOT": 32
     },
     "requirement": null
+  },
+  "UNCOMMON_HOOK": {
+    "item_id": "UNCOMMON_HOOK",
+    "name": "Uncommon Hook",
+    "count": 1,
+    "tier": "UNCOMMON",
+    "materials": {
+      "ENCHANTED_WATER_LILY": 2,
+      "BUSTED_BELT_BUCKLE": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "WATER_LILY",
+      "collection_name": "Lily Pad",
+      "tier": 5,
+      "tier_code": "WATER_LILY_5",
+      "amount_required": 1000
+    }
   },
   "UNSTABLE_DRAGON_BOOTS": {
     "item_id": "UNSTABLE_DRAGON_BOOTS",
@@ -34305,6 +36880,19 @@
       "amount_required": 10
     }
   },
+  "VENGEFUL_MONARCH_GLOVES": {
+    "item_id": "VENGEFUL_MONARCH_GLOVES",
+    "name": "Vengeful Monarch Necklace",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "ENCHANTED_GOLD_BLOCK": 128,
+      "GOLDEN_TOOTH": 192,
+      "SOUL_OF_THE_OMEGA": 1,
+      "EVER_REGENERATING_HEART": 2
+    },
+    "requirement": null
+  },
   "ENCHANTMENT_VENOMOUS_4": {
     "item_id": "ENCHANTMENT_VENOMOUS_4",
     "name": "Venomous IV",
@@ -34760,6 +37348,24 @@
     },
     "requirement": null
   },
+  "WEATHERED_POCKET_LIGHTNING_ROD": {
+    "item_id": "WEATHERED_POCKET_LIGHTNING_ROD",
+    "name": "Weathered Pocket Lightning Rod",
+    "count": 1,
+    "tier": "RARE",
+    "materials": {
+      "ENCHANTED_COPPER_BLOCK": 16,
+      "EXPOSED_POCKET_LIGHTNING_ROD": 1
+    },
+    "requirement": {
+      "type": "collection",
+      "collection_id": "COPPER_INGOT",
+      "collection_name": "Copper Ingot",
+      "tier": 8,
+      "tier_code": "COPPER_INGOT_8",
+      "amount_required": 25000
+    }
+  },
   "WEATHER_NODE": {
     "item_id": "WEATHER_NODE",
     "name": "Weather Node",
@@ -34784,16 +37390,15 @@
     "count": 1,
     "tier": "UNCOMMON",
     "materials": {
-      "ENCHANTED_REDSTONE": 2,
-      "STICK": 1
+      "ENCHANTED_COPPER_INGOT": 3
     },
     "requirement": {
       "type": "collection",
-      "collection_id": "REDSTONE",
-      "collection_name": "Redstone Dust",
-      "tier": 4,
-      "tier_code": "REDSTONE_4",
-      "amount_required": 1500
+      "collection_id": "COPPER_INGOT",
+      "collection_name": "Copper Ingot",
+      "tier": 3,
+      "tier_code": "COPPER_INGOT_3",
+      "amount_required": 250
     }
   },
   "WEB": {
@@ -34885,25 +37490,6 @@
       "WEREWOLF_SKIN": 28
     },
     "requirement": null
-  },
-  "WHALE_BAIT": {
-    "item_id": "WHALE_BAIT",
-    "name": "Whale Bait",
-    "count": 1,
-    "tier": "RARE",
-    "materials": {
-      "FISH_BAIT": 1,
-      "LIGHT_BAIT": 1,
-      "DARK_BAIT": 1
-    },
-    "requirement": {
-      "type": "collection",
-      "collection_id": "WATER_LILY",
-      "collection_name": "Lily Pad",
-      "tier": 6,
-      "tier_code": "WATER_LILY_6",
-      "amount_required": 1500
-    }
   },
   "WHEAT": {
     "item_id": "WHEAT",
@@ -35195,6 +37781,93 @@
     "materials": {
       "TIGHT_PANTS_FRAGMENT": 4,
       "LEGGINGS_OF_THE_COVEN": 1
+    },
+    "requirement": null
+  },
+  "WOLFHOUND_BOOTS": {
+    "item_id": "WOLFHOUND_BOOTS",
+    "name": "Wolfhound Boots",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "FIGSTONE": 64,
+      "RED_CLAW_EGG": 1,
+      "MANGCORE": 16,
+      "ENCHANTED_GOLD_BLOCK": 32,
+      "MASTIFF_BOOTS": 1,
+      "GOLDEN_TOOTH": 64
+    },
+    "requirement": null
+  },
+  "WOLFHOUND_CHESTPLATE": {
+    "item_id": "WOLFHOUND_CHESTPLATE",
+    "name": "Wolfhound Chestplate",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "FIGSTONE": 64,
+      "RED_CLAW_EGG": 1,
+      "MANGCORE": 16,
+      "ENCHANTED_GOLD_BLOCK": 32,
+      "MASTIFF_CHESTPLATE": 1,
+      "GOLDEN_TOOTH": 64
+    },
+    "requirement": null
+  },
+  "WOLFHOUND_HELMET": {
+    "item_id": "WOLFHOUND_HELMET",
+    "name": "Wolfhound Helmet",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "FIGSTONE": 64,
+      "RED_CLAW_EGG": 1,
+      "MANGCORE": 16,
+      "ENCHANTED_GOLD_BLOCK": 32,
+      "MASTIFF_HELMET": 1,
+      "GOLDEN_TOOTH": 64
+    },
+    "requirement": null
+  },
+  "WOLFHOUND_LEGGINGS": {
+    "item_id": "WOLFHOUND_LEGGINGS",
+    "name": "Wolfhound Leggings",
+    "count": 1,
+    "tier": "LEGENDARY",
+    "materials": {
+      "FIGSTONE": 64,
+      "RED_CLAW_EGG": 1,
+      "MANGCORE": 16,
+      "ENCHANTED_GOLD_BLOCK": 32,
+      "MASTIFF_LEGGINGS": 1,
+      "GOLDEN_TOOTH": 64
+    },
+    "requirement": null
+  },
+  "WOLF_ARTIFACT": {
+    "item_id": "WOLF_ARTIFACT",
+    "name": "Wolf Artifact",
+    "count": 1,
+    "tier": "EPIC",
+    "materials": {
+      "ENCHANTED_BONE_BLOCK": 4,
+      "STRONG_WOLF_CATALYST": 1,
+      "MANGCORE": 3,
+      "WOLF_RING": 1
+    },
+    "requirement": null
+  },
+  "WOLF_REPELLENT": {
+    "item_id": "WOLF_REPELLENT",
+    "name": "Wolf Repellent",
+    "count": 1,
+    "tier": "EPIC",
+    "materials": {
+      "FIGSTONE": 4,
+      "GOLDEN_TOOTH": 32,
+      "INK_SACK:3": 1,
+      "ENCHANTED_IRON_BLOCK": 8,
+      "RED_CLAW_EGG": 1
     },
     "requirement": null
   },
