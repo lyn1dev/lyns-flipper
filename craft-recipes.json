@@ -8520,7 +8520,7 @@
     "tier": "EPIC",
     "materials": {
       "ENCHANTED_EMERALD_BLOCK": 2,
-      "STICK": 1
+      "FANCY_SWORD": 1
     },
     "requirement": {
       "type": "collection",
@@ -14208,6 +14208,17 @@
       "name": "Spider Slayer 6"
     }
   },
+  "FOOLS_BLUEPRINT_SCRAP": {
+    "item_id": "FOOLS_BLUEPRINT_SCRAP",
+    "name": "Fool's Blueprint Scrap",
+    "count": 1,
+    "tier": "SPECIAL",
+    "materials": {
+      "GOLD_INGOT": 137,
+      "GOLEMHEART": 1
+    },
+    "requirement": null
+  },
   "FORAGING_1_PORTAL": {
     "item_id": "FORAGING_1_PORTAL",
     "name": "Portal to Birch Park",
@@ -15690,6 +15701,24 @@
       "tier_code": "GOLD_INGOT_1",
       "amount_required": 50
     }
+  },
+  "GOLD_GOLEM_PET_BLUEPRINT": {
+    "item_id": "GOLD_GOLEM_PET_BLUEPRINT",
+    "name": "Gold Golem Pet Blueprint",
+    "count": 1,
+    "tier": "SPECIAL",
+    "materials": {
+      "HIDDEN_BLUEPRINT_SCRAP": 1,
+      "FELINE_BLUEPRINT_SCRAP": 1,
+      "HEARTY_BLUEPRINT_SCRAP": 1,
+      "LEAFY_BLUEPRINT_SCRAP": 1,
+      "TIMED_BLUEPRINT_SCRAP": 1,
+      "RIPPED_BLUEPRINT_SCRAP": 1,
+      "RESONATING_BLUEPRINT_SCRAP": 1,
+      "VOIDED_BLUEPRINT_SCRAP": 1,
+      "FOOLS_BLUEPRINT_SCRAP": 1
+    },
+    "requirement": null
   },
   "GOLD_HELMET": {
     "item_id": "GOLD_HELMET",
@@ -22772,25 +22801,6 @@
       "tier": 3,
       "tier_code": "DIAMOND_3",
       "amount_required": 250
-    }
-  },
-  "MINING_2_TRAVEL_SCROLL": {
-    "item_id": "MINING_2_TRAVEL_SCROLL",
-    "name": "Travel Scroll to Deep Caverns",
-    "count": 1,
-    "tier": "RARE",
-    "materials": {
-      "ENCHANTED_REDSTONE": 48,
-      "ENCHANTED_LAPIS_LAZULI": 80,
-      "ENCHANTED_ENDER_PEARL": 16
-    },
-    "requirement": {
-      "type": "collection",
-      "collection_id": "REDSTONE",
-      "collection_name": "Redstone Dust",
-      "tier": 5,
-      "tier_code": "REDSTONE_5",
-      "amount_required": 2500
     }
   },
   "MINION_EXPANDER": {
@@ -33486,7 +33496,7 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "SVEN_FRAGMENT": 16,
+      "SVEN_FRAGMENT": 18,
       "GOLDEN_TOOTH": 24,
       "POOCH_SWORD": 1
     },
