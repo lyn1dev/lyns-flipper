@@ -2491,24 +2491,6 @@
     },
     "requirement": null
   },
-  "BLOBFISH_HAT": {
-    "item_id": "BLOBFISH_HAT",
-    "name": "Blobfish Hat",
-    "count": 1,
-    "tier": "UNCOMMON",
-    "materials": {
-      "WATER_LILY": 5,
-      "CLAY_BALL": 4
-    },
-    "requirement": {
-      "type": "collection",
-      "collection_id": "WATER_LILY",
-      "collection_name": "Lily Pad",
-      "tier": 2,
-      "tier_code": "WATER_LILY_2",
-      "amount_required": 100
-    }
-  },
   "BLOODBADGE": {
     "item_id": "BLOODBADGE",
     "name": "Bloodbadge",
@@ -2603,7 +2585,12 @@
       "GOLDEN_TOOTH": 64,
       "ENCHANTED_GOLD_BLOCK": 1
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "wolf",
+      "level": 7,
+      "name": "Wolf Slayer 7"
+    }
   },
   "BLOOD_SOAKED_COINS": {
     "item_id": "BLOOD_SOAKED_COINS",
@@ -2773,8 +2760,8 @@
     "requirement": {
       "type": "slayer",
       "slayer_type": "wolf",
-      "level": 6,
-      "name": "Wolf Slayer 6"
+      "level": 3,
+      "name": "Wolf Slayer 3"
     }
   },
   "BOUQUET_OF_LIES": {
@@ -4485,8 +4472,8 @@
     "requirement": {
       "type": "slayer",
       "slayer_type": "wolf",
-      "level": 6,
-      "name": "Wolf Slayer 6"
+      "level": 3,
+      "name": "Wolf Slayer 3"
     }
   },
   "CHICKEN_GENERATOR_1": {
@@ -4969,24 +4956,6 @@
       "tier": 1,
       "tier_code": "CLAY_BALL_1",
       "amount_required": 25
-    }
-  },
-  "CLEAVER": {
-    "item_id": "CLEAVER",
-    "name": "Cleaver",
-    "count": 1,
-    "tier": "UNCOMMON",
-    "materials": {
-      "GOLD_INGOT": 4,
-      "STICK": 2
-    },
-    "requirement": {
-      "type": "collection",
-      "collection_id": "GOLD_INGOT",
-      "collection_name": "Gold Ingot",
-      "tier": 2,
-      "tier_code": "GOLD_INGOT_2",
-      "amount_required": 100
     }
   },
   "CLOWNFISH_CLOAK": {
@@ -8379,8 +8348,8 @@
     "requirement": {
       "type": "slayer",
       "slayer_type": "wolf",
-      "level": 5,
-      "name": "Wolf Slayer 5"
+      "level": 2,
+      "name": "Wolf Slayer 2"
     }
   },
   "EMBER_BOOTS": {
@@ -9084,17 +9053,9 @@
     "count": 1,
     "tier": "UNCOMMON",
     "materials": {
-      "COAL": 128,
-      "LOG": 32
+      "COAL:1": 160
     },
-    "requirement": {
-      "type": "collection",
-      "collection_id": "COAL",
-      "collection_name": "Coal",
-      "tier": 5,
-      "tier_code": "COAL_5",
-      "amount_required": 2500
-    }
+    "requirement": null
   },
   "ENCHANTED_CLAY_BALL": {
     "item_id": "ENCHANTED_CLAY_BALL",
@@ -11915,7 +11876,12 @@
       "EVER_REGENERATING_HEART": 1,
       "HUNTER_RING": 1
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "wolf",
+      "level": 8,
+      "name": "Wolf Slayer 8"
+    }
   },
   "EVERBURNING_FLAME": {
     "item_id": "EVERBURNING_FLAME",
@@ -14214,7 +14180,7 @@
     "count": 1,
     "tier": "SPECIAL",
     "materials": {
-      "GOLD_INGOT": 137,
+      "GOLD_INGOT": 64,
       "GOLEMHEART": 1
     },
     "requirement": null
@@ -16314,7 +16280,7 @@
     "count": 1,
     "tier": "RARE",
     "materials": {
-      "ENCHANTED_DARK_OAK_LOG": 256
+      "ENCHANTED_DARK_OAK_LOG": 64
     },
     "requirement": {
       "type": "collection",
@@ -16331,7 +16297,7 @@
     "count": 1,
     "tier": "RARE",
     "materials": {
-      "ENCHANTED_DARK_OAK_LOG": 512
+      "ENCHANTED_DARK_OAK_LOG": 128
     },
     "requirement": {
       "type": "collection",
@@ -16348,7 +16314,7 @@
     "count": 1,
     "tier": "RARE",
     "materials": {
-      "ENCHANTED_DARK_OAK_LOG": 320
+      "ENCHANTED_DARK_OAK_LOG": 80
     },
     "requirement": {
       "type": "collection",
@@ -16365,7 +16331,7 @@
     "count": 1,
     "tier": "RARE",
     "materials": {
-      "ENCHANTED_DARK_OAK_LOG": 448
+      "ENCHANTED_DARK_OAK_LOG": 112
     },
     "requirement": {
       "type": "collection",
@@ -17167,8 +17133,8 @@
     "requirement": {
       "type": "slayer",
       "slayer_type": "wolf",
-      "level": 6,
-      "name": "Wolf Slayer 6"
+      "level": 3,
+      "name": "Wolf Slayer 3"
     }
   },
   "HEMOBOMB": {
@@ -17718,8 +17684,8 @@
     "requirement": {
       "type": "slayer",
       "slayer_type": "wolf",
-      "level": 8,
-      "name": "Wolf Slayer 8"
+      "level": 7,
+      "name": "Wolf Slayer 7"
     }
   },
   "HUNTER_TALISMAN": {
@@ -17734,8 +17700,8 @@
     "requirement": {
       "type": "slayer",
       "slayer_type": "wolf",
-      "level": 7,
-      "name": "Wolf Slayer 7"
+      "level": 6,
+      "name": "Wolf Slayer 6"
     }
   },
   "HURRICANE_BOW": {
@@ -19829,7 +19795,7 @@
     "count": 1,
     "tier": "RARE",
     "materials": {
-      "GOLD_INGOT": 256,
+      "GOLD_INGOT": 64,
       "ROOKIE_PICKAXE": 1,
       "STICK": 1
     },
@@ -20301,8 +20267,8 @@
     "requirement": {
       "type": "slayer",
       "slayer_type": "wolf",
-      "level": 7,
-      "name": "Wolf Slayer 7"
+      "level": 2,
+      "name": "Wolf Slayer 2"
     }
   },
   "LAUNCH_PAD": {
@@ -20604,8 +20570,8 @@
     "requirement": {
       "type": "slayer",
       "slayer_type": "wolf",
-      "level": 6,
-      "name": "Wolf Slayer 6"
+      "level": 3,
+      "name": "Wolf Slayer 3"
     }
   },
   "LESSER_ORB_OF_HEALING": {
@@ -21618,7 +21584,7 @@
     "tier": "RARE",
     "materials": {
       "ENCHANTED_LAPIS_LAZULI_BLOCK": 4,
-      "GOLDEN_TOOTH": 32,
+      "GOLDEN_TOOTH": 16,
       "RADIANT_POWER_ORB": 1
     },
     "requirement": {
@@ -21833,8 +21799,8 @@
     "requirement": {
       "type": "slayer",
       "slayer_type": "wolf",
-      "level": 4,
-      "name": "Wolf Slayer 4"
+      "level": 5,
+      "name": "Wolf Slayer 5"
     }
   },
   "MASTIFF_CHESTPLATE": {
@@ -21851,8 +21817,8 @@
     "requirement": {
       "type": "slayer",
       "slayer_type": "wolf",
-      "level": 4,
-      "name": "Wolf Slayer 4"
+      "level": 5,
+      "name": "Wolf Slayer 5"
     }
   },
   "MASTIFF_HELMET": {
@@ -21869,8 +21835,8 @@
     "requirement": {
       "type": "slayer",
       "slayer_type": "wolf",
-      "level": 4,
-      "name": "Wolf Slayer 4"
+      "level": 5,
+      "name": "Wolf Slayer 5"
     }
   },
   "MASTIFF_LEGGINGS": {
@@ -21887,8 +21853,8 @@
     "requirement": {
       "type": "slayer",
       "slayer_type": "wolf",
-      "level": 4,
-      "name": "Wolf Slayer 4"
+      "level": 5,
+      "name": "Wolf Slayer 5"
     }
   },
   "MATCH_STICKS": {
@@ -22762,44 +22728,6 @@
       "collection_name": "Coal",
       "tier": 3,
       "tier_code": "COAL_3",
-      "amount_required": 250
-    }
-  },
-  "MINING_1_PORTAL": {
-    "item_id": "MINING_1_PORTAL",
-    "name": "Portal to the Golemforge",
-    "count": 1,
-    "tier": "COMMON",
-    "materials": {
-      "IRON_ORE": 48,
-      "GOLD_ORE": 80,
-      "ENCHANTED_ENDER_PEARL": 16
-    },
-    "requirement": {
-      "type": "collection",
-      "collection_id": "GOLD_INGOT",
-      "collection_name": "Gold Ingot",
-      "tier": 4,
-      "tier_code": "GOLD_INGOT_4",
-      "amount_required": 1000
-    }
-  },
-  "MINING_2_PORTAL": {
-    "item_id": "MINING_2_PORTAL",
-    "name": "Portal to the Deep Caverns",
-    "count": 1,
-    "tier": "COMMON",
-    "materials": {
-      "REDSTONE_BLOCK": 48,
-      "LAPIS_BLOCK": 80,
-      "ENDER_PEARL": 16
-    },
-    "requirement": {
-      "type": "collection",
-      "collection_id": "DIAMOND",
-      "collection_name": "Diamond",
-      "tier": 3,
-      "tier_code": "DIAMOND_3",
       "amount_required": 250
     }
   },
@@ -25547,7 +25475,7 @@
   },
   "PET_ITEM_HARDENED_SCALES_UNCOMMON": {
     "item_id": "PET_ITEM_HARDENED_SCALES_UNCOMMON",
-    "name": "Hardened Scales",
+    "name": "Diamond Scales",
     "count": 1,
     "tier": "UNCOMMON",
     "materials": {
@@ -25824,8 +25752,8 @@
     "requirement": {
       "type": "slayer",
       "slayer_type": "wolf",
-      "level": 7,
-      "name": "Wolf Slayer 7"
+      "level": 8,
+      "name": "Wolf Slayer 8"
     }
   },
   "PLASMA_BUCKET": {
@@ -25863,8 +25791,7 @@
     "count": 1,
     "tier": "COMMON",
     "materials": {
-      "ENCHANTED_COPPER_BLOCK": 1,
-      "ENCHANTED_COPPER_INGOT": 2
+      "ENCHANTED_COPPER_INGOT": 48
     },
     "requirement": {
       "type": "collection",
@@ -29800,11 +29727,16 @@
     "count": 1,
     "tier": "EPIC",
     "materials": {
-      "GOLDEN_TOOTH": 2,
+      "WOLF_TOOTH": 12,
       "ENCHANTED_IRON": 64,
       "EDIBLE_MACE": 1
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "wolf",
+      "level": 4,
+      "name": "Wolf Slayer 4"
+    }
   },
   "SHARK_BAIT": {
     "item_id": "SHARK_BAIT",
@@ -30507,7 +30439,12 @@
       "GOLDEN_TOOTH": 64,
       "ENCHANTED_PAPER": 64
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "wolf",
+      "level": 6,
+      "name": "Wolf Slayer 6"
+    }
   },
   "SLIMERALD": {
     "item_id": "SLIMERALD",
@@ -33229,11 +33166,9 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "ENCHANTED_SULPHUR_CUBE": 8,
       "ANNIHILATION_CLOAK": 1,
-      "INFERNO_FRAGMENT": 16,
-      "INFERNO_VERTEX": 4,
-      "MOLTEN_POWDER": 64
+      "MOLTEN_POWDER": 128,
+      "INFERNO_FRAGMENT": 20
     },
     "requirement": null
   },
@@ -33243,8 +33178,8 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "VOIDGLOOM_FRAGMENT": 16,
-      "NULL_OVOID": 64,
+      "VOIDGLOOM_FRAGMENT": 18,
+      "NULL_OVOID": 128,
       "ATOMSPLIT_KATANA": 1
     },
     "requirement": null
@@ -33255,7 +33190,7 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "REVENANT_FRAGMENT": 16,
+      "REVENANT_FRAGMENT": 18,
       "REVENANT_VISCERA": 128,
       "AXE_OF_THE_SHREDDED": 1
     },
@@ -33403,9 +33338,8 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "MOLTEN_POWDER": 32,
-      "INFERNO_VERTEX": 8,
-      "INFERNO_FRAGMENT": 16,
+      "INFERNO_FRAGMENT": 18,
+      "MOLTEN_POWDER": 128,
       "HEARTFIRE_DAGGER": 1
     },
     "requirement": null
@@ -33416,9 +33350,8 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "MOLTEN_POWDER": 32,
-      "INFERNO_VERTEX": 8,
-      "INFERNO_FRAGMENT": 16,
+      "INFERNO_FRAGMENT": 18,
+      "MOLTEN_POWDER": 128,
       "HEARTMAW_DAGGER": 1
     },
     "requirement": null
@@ -33497,7 +33430,7 @@
     "tier": "LEGENDARY",
     "materials": {
       "SVEN_FRAGMENT": 18,
-      "GOLDEN_TOOTH": 24,
+      "GOLDEN_TOOTH": 128,
       "POOCH_SWORD": 1
     },
     "requirement": null
@@ -33752,8 +33685,8 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "ENCHANTED_GOLD_BLOCK": 64,
-      "SVEN_FRAGMENT": 24,
+      "SVEN_FRAGMENT": 20,
+      "GOLDEN_TOOTH": 128,
       "VENGEFUL_MONARCH_GLOVES": 1
     },
     "requirement": null
@@ -33789,8 +33722,8 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "SVEN_FRAGMENT": 12,
-      "FIGSTONE": 8,
+      "SVEN_FRAGMENT": 4,
+      "GOLDEN_TOOTH": 32,
       "WOLFHOUND_BOOTS": 1
     },
     "requirement": null
@@ -33801,8 +33734,8 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "SVEN_FRAGMENT": 12,
-      "FIGSTONE": 8,
+      "SVEN_FRAGMENT": 4,
+      "GOLDEN_TOOTH": 32,
       "WOLFHOUND_CHESTPLATE": 1
     },
     "requirement": null
@@ -33813,8 +33746,8 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "SVEN_FRAGMENT": 12,
-      "FIGSTONE": 8,
+      "SVEN_FRAGMENT": 4,
+      "GOLDEN_TOOTH": 32,
       "WOLFHOUND_HELMET": 1
     },
     "requirement": null
@@ -33825,8 +33758,8 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "SVEN_FRAGMENT": 12,
-      "FIGSTONE": 8,
+      "SVEN_FRAGMENT": 4,
+      "GOLDEN_TOOTH": 32,
       "WOLFHOUND_LEGGINGS": 1
     },
     "requirement": null
@@ -34023,24 +33956,6 @@
       "STICK": 2
     },
     "requirement": null
-  },
-  "STONE_BRIDGE": {
-    "item_id": "STONE_BRIDGE",
-    "name": "Stone Platform",
-    "count": 1,
-    "tier": "COMMON",
-    "materials": {
-      "SMOOTH_BRICK": 64,
-      "EGG": 1
-    },
-    "requirement": {
-      "type": "collection",
-      "collection_id": "COBBLESTONE",
-      "collection_name": "Cobblestone",
-      "tier": 2,
-      "tier_code": "COBBLESTONE_2",
-      "amount_required": 100
-    }
   },
   "STONE_BUTTON": {
     "item_id": "STONE_BUTTON",
@@ -34842,7 +34757,12 @@
       "WOLF_TOOTH": 80,
       "ENCHANTED_LEATHER": 1
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "wolf",
+      "level": 4,
+      "name": "Wolf Slayer 4"
+    }
   },
   "SVEN_GENERATOR_10": {
     "item_id": "SVEN_GENERATOR_10",
@@ -36901,7 +36821,12 @@
       "SOUL_OF_THE_OMEGA": 1,
       "EVER_REGENERATING_HEART": 2
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "wolf",
+      "level": 8,
+      "name": "Wolf Slayer 8"
+    }
   },
   "ENCHANTMENT_VENOMOUS_4": {
     "item_id": "ENCHANTMENT_VENOMOUS_4",
@@ -37807,7 +37732,12 @@
       "MASTIFF_BOOTS": 1,
       "GOLDEN_TOOTH": 64
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "wolf",
+      "level": 7,
+      "name": "Wolf Slayer 7"
+    }
   },
   "WOLFHOUND_CHESTPLATE": {
     "item_id": "WOLFHOUND_CHESTPLATE",
@@ -37822,7 +37752,12 @@
       "MASTIFF_CHESTPLATE": 1,
       "GOLDEN_TOOTH": 64
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "wolf",
+      "level": 7,
+      "name": "Wolf Slayer 7"
+    }
   },
   "WOLFHOUND_HELMET": {
     "item_id": "WOLFHOUND_HELMET",
@@ -37837,7 +37772,12 @@
       "MASTIFF_HELMET": 1,
       "GOLDEN_TOOTH": 64
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "wolf",
+      "level": 7,
+      "name": "Wolf Slayer 7"
+    }
   },
   "WOLFHOUND_LEGGINGS": {
     "item_id": "WOLFHOUND_LEGGINGS",
@@ -37852,7 +37792,12 @@
       "MASTIFF_LEGGINGS": 1,
       "GOLDEN_TOOTH": 64
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "wolf",
+      "level": 7,
+      "name": "Wolf Slayer 7"
+    }
   },
   "WOLF_ARTIFACT": {
     "item_id": "WOLF_ARTIFACT",
@@ -37879,7 +37824,12 @@
       "ENCHANTED_IRON_BLOCK": 8,
       "RED_CLAW_EGG": 1
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "wolf",
+      "level": 6,
+      "name": "Wolf Slayer 6"
+    }
   },
   "WOLF_RING": {
     "item_id": "WOLF_RING",
