@@ -33279,8 +33279,8 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "VOIDGLOOM_FRAGMENT": 12,
-      "NULL_OVOID": 2,
+      "VOIDGLOOM_FRAGMENT": 4,
+      "NULL_OVOID": 32,
       "FINAL_DESTINATION_BOOTS": 1
     },
     "requirement": null
@@ -33291,8 +33291,8 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "VOIDGLOOM_FRAGMENT": 12,
-      "NULL_OVOID": 2,
+      "VOIDGLOOM_FRAGMENT": 4,
+      "NULL_OVOID": 32,
       "FINAL_DESTINATION_CHESTPLATE": 1
     },
     "requirement": null
@@ -33303,8 +33303,8 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "VOIDGLOOM_FRAGMENT": 12,
-      "NULL_OVOID": 2,
+      "VOIDGLOOM_FRAGMENT": 4,
+      "NULL_OVOID": 32,
       "FINAL_DESTINATION_HELMET": 1
     },
     "requirement": null
@@ -33315,8 +33315,8 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "VOIDGLOOM_FRAGMENT": 12,
-      "NULL_OVOID": 2,
+      "VOIDGLOOM_FRAGMENT": 4,
+      "NULL_OVOID": 32,
       "FINAL_DESTINATION_LEGGINGS": 1
     },
     "requirement": null
@@ -33418,7 +33418,7 @@
     "tier": "LEGENDARY",
     "materials": {
       "TARANTULA_FRAGMENT": 18,
-      "TARANTULA_SILK": 64,
+      "TARANTULA_SILK": 128,
       "MOSQUITO_BOW": 1
     },
     "requirement": null
@@ -33441,7 +33441,7 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "TARANTULA_FRAGMENT": 12,
+      "TARANTULA_FRAGMENT": 4,
       "TARANTULA_SILK": 32,
       "PRIMORDIAL_BOOTS": 1
     },
@@ -33453,7 +33453,7 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "TARANTULA_FRAGMENT": 12,
+      "TARANTULA_FRAGMENT": 4,
       "TARANTULA_SILK": 32,
       "PRIMORDIAL_CHESTPLATE": 1
     },
@@ -33465,7 +33465,7 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "TARANTULA_FRAGMENT": 12,
+      "TARANTULA_FRAGMENT": 4,
       "TARANTULA_SILK": 32,
       "PRIMORDIAL_HELMET": 1
     },
@@ -33477,7 +33477,7 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "TARANTULA_FRAGMENT": 12,
+      "TARANTULA_FRAGMENT": 4,
       "TARANTULA_SILK": 32,
       "PRIMORDIAL_LEGGINGS": 1
     },
@@ -33489,8 +33489,8 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "REVENANT_FRAGMENT": 12,
-      "REVENANT_VISCERA": 64,
+      "REVENANT_FRAGMENT": 4,
+      "REVENANT_VISCERA": 32,
       "REAPER_BOOTS": 1
     },
     "requirement": null
@@ -33501,8 +33501,8 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "REVENANT_FRAGMENT": 12,
-      "REVENANT_VISCERA": 64,
+      "REVENANT_FRAGMENT": 4,
+      "REVENANT_VISCERA": 32,
       "REAPER_CHESTPLATE": 1
     },
     "requirement": null
@@ -33513,8 +33513,8 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "REVENANT_FRAGMENT": 12,
-      "REVENANT_VISCERA": 64,
+      "REVENANT_FRAGMENT": 4,
+      "REVENANT_VISCERA": 32,
       "REAPER_LEGGINGS": 1
     },
     "requirement": null
@@ -33525,8 +33525,8 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
-      "REVENANT_FRAGMENT": 12,
-      "REVENANT_VISCERA": 64,
+      "REVENANT_FRAGMENT": 4,
+      "REVENANT_VISCERA": 32,
       "REAPER_MASK": 1
     },
     "requirement": null
@@ -33627,8 +33627,8 @@
     "count": 1,
     "tier": "LEGENDARY",
     "materials": {
+      "TARANTULA_FRAGMENT": 18,
       "TARANTULA_SILK": 128,
-      "TARANTULA_FRAGMENT": 16,
       "STING": 1
     },
     "requirement": null
@@ -33651,7 +33651,7 @@
     "tier": "LEGENDARY",
     "materials": {
       "VOIDGLOOM_FRAGMENT": 18,
-      "NULL_OVOID": 96,
+      "NULL_OVOID": 128,
       "TERMINATOR": 1
     },
     "requirement": null
@@ -33663,7 +33663,7 @@
     "tier": "LEGENDARY",
     "materials": {
       "TARANTULA_FRAGMENT": 20,
-      "TARANTULA_SILK": 64,
+      "TARANTULA_SILK": 128,
       "THE_PRIMORDIAL": 1
     },
     "requirement": null
@@ -33712,7 +33712,7 @@
     "materials": {
       "REVENANT_FRAGMENT": 20,
       "WARDEN_HELMET": 1,
-      "ENCHANTED_IRON_BLOCK": 64
+      "REVENANT_VISCERA": 128
     },
     "requirement": null
   },
