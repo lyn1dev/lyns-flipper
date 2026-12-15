@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-14T07:47:48.752Z",
-  "gameVersion": "0.28.0.7",
+  "syncedAt": "2026-12-15T10:00:32.619Z",
+  "gameVersion": "0.28.0.8",
   "sources": {
     "fusions": "https://github.com/Campionnn/SkyShards-Parser/tree/1ee10a572d3fa1b94b4b2085aa80a00b15b1e2b7",
-    "recipes": "https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO/tree/c004fd64c70529e87e2fd8d2a1724fe4f765f2be"
+    "recipes": "https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO/tree/aa44505353881825421cc57efee84b9aafa415a4"
   }
 }
