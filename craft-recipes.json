@@ -19583,7 +19583,7 @@
   },
   "LAPIS_BLOCK": {
     "item_id": "LAPIS_BLOCK",
-    "name": "Lapis Lazuli Block",
+    "name": "Block of Lapis Lazuli",
     "count": 1,
     "tier": "COMMON",
     "materials": {
