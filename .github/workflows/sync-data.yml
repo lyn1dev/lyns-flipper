@@ -59,7 +59,7 @@ jobs:
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           DISCORD_PING_ID: ${{ secrets.DISCORD_PING_ID }}
-          SITE_URL: https://lyn-flipper.vercel.app
+          SITE_URL: https://flipper.lyn1.dev
           STATUS: ${{ steps.sync.outputs.status }}
         run: |
           if [ -z "$DISCORD_WEBHOOK_URL" ]; then
