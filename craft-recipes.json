@@ -33791,6 +33791,17 @@
       "name": "Vampire Slayer 2"
     }
   },
+  "ENCHANTMENT_STEALTH_1": {
+    "item_id": "ENCHANTMENT_STEALTH_1",
+    "name": "Stealth I",
+    "count": 1,
+    "tier": "COMMON",
+    "materials": {
+      "PAPER": 3,
+      "MANGCORE": 1
+    },
+    "requirement": null
+  },
   "STEP": {
     "item_id": "STEP",
     "name": "Stone Slab",
