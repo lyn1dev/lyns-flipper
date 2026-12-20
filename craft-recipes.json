@@ -1505,9 +1505,9 @@
       "BUSTED_BELT_BUCKLE": 8,
       "OLD_LEATHER_BOOT": 1,
       "ALLIGATOR_SKIN": 8,
-      "BRONZE_BOWL": 16,
+      "BRONZE_BOWL": 32,
       "WATER_ORB": 1,
-      "TORN_CLOTH": 16,
+      "TORN_CLOTH": 32,
       "CONDENSED_WATER_LILY": 1,
       "RUSTY_COIN": 64,
       "POISON_SAMPLE": 1
@@ -37283,7 +37283,7 @@
     "tier": "EPIC",
     "materials": {
       "ENCHANTED_COOKED_FISH": 1,
-      "ENCHANTED_SPONGE": 8,
+      "ENCHANTED_SPONGE": 16,
       "ENCHANTED_RAW_SALMON": 16,
       "ENCHANTED_PRISMARINE_SHARD": 16,
       "ENCHANTED_WATER_LILY": 16,
