@@ -28897,7 +28897,7 @@
     "count": 1,
     "tier": "MYTHIC",
     "materials": {
-      "FLORAL_GELATIN": 128,
+      "FLORAL_GELATIN": 64,
       "JELLY": 64
     },
     "requirement": null
