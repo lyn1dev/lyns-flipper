@@ -1664,7 +1664,7 @@
     "count": 1,
     "tier": "COMMON",
     "materials": {
-      "RAW_FISH:3": 8,
+      "RAW_FISH": 8,
       "LEATHER": 1
     },
     "requirement": {
@@ -19972,9 +19972,8 @@
     "count": 1,
     "tier": "EPIC",
     "materials": {
-      "ENCHANTED_PUFFERFISH": 112,
-      "ENCHANTED_STRING": 16,
-      "ENCHANTED_LEATHER": 12
+      "ENCHANTED_WATER_LILY": 128,
+      "LARGE_FISHING_SACK": 1
     },
     "requirement": {
       "type": "collection",
@@ -20060,7 +20059,7 @@
     "count": 1,
     "tier": "EPIC",
     "materials": {
-      "ENCHANTED_PUFFERFISH": 64,
+      "ENCHANTED_WATER_LILY": 64,
       "MEDIUM_FISHING_SACK": 1
     },
     "requirement": {
@@ -22027,7 +22026,7 @@
     "count": 1,
     "tier": "RARE",
     "materials": {
-      "ENCHANTED_PUFFERFISH": 32,
+      "ENCHANTED_WATER_LILY": 8,
       "SMALL_FISHING_SACK": 1
     },
     "requirement": {
@@ -30759,7 +30758,7 @@
     "count": 1,
     "tier": "UNCOMMON",
     "materials": {
-      "ENCHANTED_PUFFERFISH": 8,
+      "WATER_LILY": 8,
       "BEGINNER_FISHING_SACK": 1
     },
     "requirement": {
