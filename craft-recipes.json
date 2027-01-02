@@ -1038,7 +1038,12 @@
       "NULL_OVOID": 32,
       "ASPECT_OF_THE_END": 1
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "enderman",
+      "level": 6,
+      "name": "Enderman Slayer 6"
+    }
   },
   "ASPIRING_LEAP": {
     "item_id": "ASPIRING_LEAP",
@@ -23928,8 +23933,8 @@
     "requirement": {
       "type": "slayer",
       "slayer_type": "enderman",
-      "level": 3,
-      "name": "Enderman Slayer 3"
+      "level": 2,
+      "name": "Enderman Slayer 2"
     }
   },
   "NUTCRACKER_BOOTS": {
@@ -25542,8 +25547,8 @@
     "requirement": {
       "type": "slayer",
       "slayer_type": "wolf",
-      "level": 8,
-      "name": "Wolf Slayer 8"
+      "level": 7,
+      "name": "Wolf Slayer 7"
     }
   },
   "PLASMA_BUCKET": {
@@ -26159,7 +26164,12 @@
       "TARANTULA_BOOTS": 1,
       "TARANTULA_SILK": 64
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "spider",
+      "level": 7,
+      "name": "Spider Slayer 7"
+    }
   },
   "PRIMORDIAL_CHESTPLATE": {
     "item_id": "PRIMORDIAL_CHESTPLATE",
@@ -26172,7 +26182,12 @@
       "TARANTULA_CHESTPLATE": 1,
       "TARANTULA_SILK": 64
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "spider",
+      "level": 7,
+      "name": "Spider Slayer 7"
+    }
   },
   "PRIMORDIAL_HELMET": {
     "item_id": "PRIMORDIAL_HELMET",
@@ -26185,7 +26200,12 @@
       "TARANTULA_HELMET": 1,
       "TARANTULA_SILK": 64
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "spider",
+      "level": 7,
+      "name": "Spider Slayer 7"
+    }
   },
   "PRIMORDIAL_LEGGINGS": {
     "item_id": "PRIMORDIAL_LEGGINGS",
@@ -26198,7 +26218,12 @@
       "TARANTULA_LEGGINGS": 1,
       "TARANTULA_SILK": 64
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "spider",
+      "level": 7,
+      "name": "Spider Slayer 7"
+    }
   },
   "PRISMARINE": {
     "item_id": "PRISMARINE",
@@ -28293,8 +28318,8 @@
     "requirement": {
       "type": "slayer",
       "slayer_type": "zombie",
-      "level": 5,
-      "name": "Zombie Slayer 5"
+      "level": 4,
+      "name": "Zombie Slayer 4"
     }
   },
   "REVENANT_GENERATOR_1": {
@@ -28306,7 +28331,12 @@
       "REVENANT_FLESH": 80,
       "CRYSTALLIZED_HEART": 1
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "zombie",
+      "level": 5,
+      "name": "Zombie Slayer 5"
+    }
   },
   "REVENANT_GENERATOR_10": {
     "item_id": "REVENANT_GENERATOR_10",
@@ -28470,7 +28500,12 @@
       "UNDEAD_CATALYST": 1,
       "UNDEAD_SWORD": 1
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "zombie",
+      "level": 3,
+      "name": "Zombie Slayer 3"
+    }
   },
   "REVENANT_VISCERA": {
     "item_id": "REVENANT_VISCERA",
@@ -29864,7 +29899,12 @@
       "TARANTULA_SILK": 64,
       "SHRIVELED_WASP": 1
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "spider",
+      "level": 7,
+      "name": "Spider Slayer 7"
+    }
   },
   "SHRIVELED_CORNEA": {
     "item_id": "SHRIVELED_CORNEA",
@@ -31043,7 +31083,12 @@
     "materials": {
       "RAW_SOULFLOW": 160
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "enderman",
+      "level": 2,
+      "name": "Enderman Slayer 2"
+    }
   },
   "SOULFLOW_BATTERY": {
     "item_id": "SOULFLOW_BATTERY",
@@ -31133,7 +31178,12 @@
       "SUMMONING_EYE": 1,
       "NULL_OVOID": 13
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "enderman",
+      "level": 3,
+      "name": "Enderman Slayer 3"
+    }
   },
   "SOUL_WHIP": {
     "item_id": "SOUL_WHIP",
@@ -33682,7 +33732,12 @@
       "SHRIVELED_WASP": 4,
       "SCORPION_FOIL": 1
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "spider",
+      "level": 8,
+      "name": "Spider Slayer 8"
+    }
   },
   "STONE:1": {
     "item_id": "STONE:1",
@@ -34893,7 +34948,12 @@
       "TARANTULA_CATALYST": 1,
       "RECLUSE_FANG": 1
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "spider",
+      "level": 4,
+      "name": "Spider Slayer 4"
+    }
   },
   "TARANTULA_GENERATOR_1": {
     "item_id": "TARANTULA_GENERATOR_1",
@@ -34904,7 +34964,12 @@
       "TARANTULA_WEB": 80,
       "ENCHANTED_FERMENTED_SPIDER_EYE": 1
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "spider",
+      "level": 5,
+      "name": "Spider Slayer 5"
+    }
   },
   "TARANTULA_GENERATOR_10": {
     "item_id": "TARANTULA_GENERATOR_10",
@@ -35393,7 +35458,12 @@
       "SHRIVELED_WASP": 2,
       "PRIMORDIAL_EYE": 1
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "spider",
+      "level": 8,
+      "name": "Spider Slayer 8"
+    }
   },
   "THIN_GLASS": {
     "item_id": "THIN_GLASS",
@@ -36174,7 +36244,12 @@
       "INFERNO_VERTEX": 1,
       "KELVIN_INVERTER": 1
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "blaze",
+      "level": 3,
+      "name": "Blaze Slayer 3"
+    }
   },
   "UPGRADE_STONE_GLACIAL": {
     "item_id": "UPGRADE_STONE_GLACIAL",
@@ -36187,7 +36262,12 @@
       "MOLTEN_POWDER": 48,
       "KELVIN_INVERTER": 6
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "blaze",
+      "level": 5,
+      "name": "Blaze Slayer 5"
+    }
   },
   "UPGRADE_STONE_SUBZERO": {
     "item_id": "UPGRADE_STONE_SUBZERO",
@@ -36202,7 +36282,12 @@
       "SUBZERO_INVERTER": 1,
       "ENCHANTED_PACKED_ICE": 64
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "blaze",
+      "level": 7,
+      "name": "Blaze Slayer 7"
+    }
   },
   "VACCINE_ARTIFACT": {
     "item_id": "VACCINE_ARTIFACT",
@@ -36707,7 +36792,12 @@
       "NULL_SPHERE": 80,
       "ENDERMAN_GENERATOR_1": 1
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "enderman",
+      "level": 4,
+      "name": "Enderman Slayer 4"
+    }
   },
   "VOIDLING_GENERATOR_10": {
     "item_id": "VOIDLING_GENERATOR_10",
@@ -36838,7 +36928,12 @@
       "NULL_SPHERE": 32,
       "STICK": 1
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "enderman",
+      "level": 1,
+      "name": "Enderman Slayer 1"
+    }
   },
   "VOID_SEPULTURE_TRAVEL_SCROLL": {
     "item_id": "VOID_SEPULTURE_TRAVEL_SCROLL",
@@ -36850,7 +36945,12 @@
       "RAW_SOULFLOW": 80,
       "ABSOLUTE_ENDER_PEARL": 16
     },
-    "requirement": null
+    "requirement": {
+      "type": "slayer",
+      "slayer_type": "enderman",
+      "level": 4,
+      "name": "Enderman Slayer 4"
+    }
   },
   "VOODOO_DOLL": {
     "item_id": "VOODOO_DOLL",
